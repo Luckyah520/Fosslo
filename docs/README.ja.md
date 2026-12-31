@@ -10,7 +10,7 @@
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/ja-mobile.svg">
-  <img src="preview/ja.svg" width="100%" alt="画面イメージ · スワイプで GitHub を巡る · 見つけたら すぐに保存 · ランキングで トレンドを追う · オフラインで README を翻訳">
+  <img src="preview/ja.svg" width="100%" alt="画面イメージ · 見つける スワイプで GitHub を巡る · 検索と保存 気になるプロジェクトに「いいね」 · ランキング 今日の話題から歴代の人気作まで · オフライン翻訳 英語の README を日本語で">
 </picture>
 
 <sub>画面はイメージです。順位とスター数は一例です。</sub>

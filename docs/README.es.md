@@ -10,7 +10,7 @@
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/es-mobile.svg">
-  <img src="preview/es.svg" width="100%" alt="Vista previa · Desliza y explora GitHub · Encuentra y guarda · Descubre qué es tendencia · Traduce sin conexión">
+  <img src="preview/es.svg" width="100%" alt="Vista previa · Explora Desliza para descubrir proyectos · Busca y guarda Un toque para añadir a favoritos · Clasificaciones Del día o de todos los tiempos · Traducción sin conexión Lee en español los README en inglés">
 </picture>
 
 <sub>Las posiciones y las estrellas se muestran a modo de ejemplo.</sub>

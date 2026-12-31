@@ -10,7 +10,7 @@
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/ko-mobile.svg">
-  <img src="preview/ko.svg" width="100%" alt="화면 예시 · 넘겨 보며 만나는 GitHub 프로젝트 · 검색하고 바로 저장하세요 · 인기 프로젝트를 순위로 한눈에 · 오프라인에서도 README 번역">
+  <img src="preview/ko.svg" width="100%" alt="화면 예시 · 프로젝트 탐색 카드를 넘기며 GitHub 둘러보기 · 검색과 저장 마음에 들면 하트를 누르세요 · 인기 순위 오늘의 인기작부터 역대 순위까지 · 오프라인 번역 영문 README를 한국어로 읽기">
 </picture>
 
 <sub>화면 속 순위와 별표 수는 예시입니다.</sub>

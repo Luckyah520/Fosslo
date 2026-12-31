@@ -10,7 +10,7 @@
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/zh-CN-mobile.svg">
-  <img src="preview/zh-CN.svg" width="100%" alt="界面示意 · 上下滑动 轻松逛 GitHub · 搜到喜欢的 点亮爱心 · 五大榜单 一眼看趋势 · 英文 README 离线也能翻">
+  <img src="preview/zh-CN.svg" width="100%" alt="界面示意 · 滑卡发现 无需登录，随手逛 GitHub · 搜索收藏 找到好项目，点一下爱心 · 热门榜单 从今日热门到历史总榜 · 离线翻译 英文 README，断网也能读">
 </picture>
 
 <sub>界面示意图，排名和星数为示例。</sub>

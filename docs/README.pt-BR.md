@@ -10,7 +10,7 @@ Quer um app para ler quadrinhos offline, mas não sabe o nome de nenhum? É só 
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/pt-BR-mobile.svg">
-  <img src="preview/pt-BR.svg" width="100%" alt="Prévia do app · Deslize e explore o GitHub · Achou? Salve nos favoritos · Veja o que está em alta · Traduza offline">
+  <img src="preview/pt-BR.svg" width="100%" alt="Prévia do app · Descubra Explore o GitHub deslizando a tela · Busca e favoritos Salve um projeto com um toque · Rankings Do dia ou de todos os tempos · Tradução offline Leia em português os READMEs em inglês">
 </picture>
 
 <sub>As posições no ranking e o número de estrelas são ilustrativos.</sub>

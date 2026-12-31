@@ -10,7 +10,7 @@ Du suchst eine Android-App, mit der du unterwegs ohne Internet Comics lesen kann
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/de-mobile.svg">
-  <img src="preview/de.svg" width="100%" alt="App-Vorschau · Durch GitHub blättern · Suchen und gleich merken · Was ist gerade angesagt? · Offline übersetzen">
+  <img src="preview/de.svg" width="100%" alt="App-Vorschau · Entdecken Durch GitHub-Projekte blättern · Suchen Mit einem Tipp als Favorit speichern · Ranglisten Vom Tagestrend bis zur Gesamtwertung · Offline übersetzen Englische READMEs auf Deutsch lesen">
 </picture>
 
 <sub>Die Abbildungen zeigen beispielhafte Platzierungen und Sterne.</sub>

@@ -10,7 +10,7 @@
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/zh-TW-mobile.svg">
-  <img src="preview/zh-TW.svg" width="100%" alt="介面示意 · 滑一滑卡片 輕鬆逛 GitHub · 找到好專案 點愛心收藏 · 打開排行榜 看看誰在竄紅 · 英文 README 離線也能翻譯">
+  <img src="preview/zh-TW.svg" width="100%" alt="介面示意 · 滑動探索 不用登入，輕鬆逛 GitHub · 搜尋與收藏 找到好專案，點愛心收藏 · 熱門排行 從今日熱門到歷年總榜 · 離線翻譯 沒網路也能讀英文 README">
 </picture>
 
 <sub>介面示意圖，排行與星號數僅供參考。</sub>

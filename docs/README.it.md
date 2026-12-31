@@ -10,7 +10,7 @@ Cerchi un’app per leggere fumetti offline su Android, ma non sai come si chiam
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/it-mobile.svg">
-  <img src="preview/it.svg" width="100%" alt="Anteprima dell’app · Scorri i progetti su GitHub · Cerca e salva tra i preferiti · Scopri cosa fa tendenza · Traduci offline">
+  <img src="preview/it.svg" width="100%" alt="Anteprima dell’app · Esplora Scorri i progetti su GitHub · Cerca e salva Un tocco per aggiungere ai preferiti · Classifiche Da quella del giorno a quella di sempre · Traduzione offline Leggi in italiano i README in inglese">
 </picture>
 
 <sub>Le posizioni in classifica e il numero di stelle sono a titolo di esempio.</sub>

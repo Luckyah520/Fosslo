@@ -10,7 +10,7 @@ Vous cherchez une appli Android pour lire des BD hors ligne, sans connaître son
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/fr-mobile.svg">
-  <img src="preview/fr.svg" width="100%" alt="Aperçu de l’application · Faites défiler les projets · Un coup de cœur ? Gardez-le. · Les tendances en un clin d’œil · Traduisez hors ligne">
+  <img src="preview/fr.svg" width="100%" alt="Aperçu de l’application · Découvrir Faites défiler les projets sur GitHub · Rechercher Un cœur pour garder vos trouvailles · Classements Du jour ou de tous les temps · Traduction hors ligne Lisez les README anglais en français">
 </picture>
 
 <sub>Les classements et le nombre d’étoiles sont donnés à titre d’exemple.</sub>

@@ -10,7 +10,7 @@ Procura uma aplicação para ler banda desenhada sem ligação à Internet e nã
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/pt-PT-mobile.svg">
-  <img src="preview/pt-PT.svg" width="100%" alt="Pré-visualização · Explore o GitHub ao seu ritmo · Pesquise e guarde nos favoritos · Veja as tendências · Traduza sem Internet">
+  <img src="preview/pt-PT.svg" width="100%" alt="Pré-visualização · Descobrir Percorra os projetos do GitHub · Pesquisa e favoritos Guarde um projeto com um toque · Classificações Do dia ou de sempre · Tradução offline Leia em português os README em inglês">
 </picture>
 
 <sub>As classificações e o número de estrelas são meramente ilustrativos.</sub>

@@ -10,7 +10,7 @@ Know what you want an app to do, but not what it’s called? Describe what you n
 
 <picture>
   <source media="(max-width: 720px)" srcset="docs/preview/en-mobile.svg">
-  <img src="docs/preview/en.svg" width="100%" alt="App previews · Swipe through GitHub · Find it. Save it. · See what’s trending · Translate READMEs offline">
+  <img src="docs/preview/en.svg" width="100%" alt="App previews · Discover Swipe through GitHub · Search Save a find with one tap · Rankings From today to all time · Offline translation Read English READMEs in your language">
 </picture>
 
 <sub>Interface illustrations with sample rankings and star counts.</sub>

@@ -2,15 +2,15 @@
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Español** · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
-**Descubre proyectos de código abierto en GitHub desde tu móvil Android.**
+**¿Acabas de llegar a GitHub? Descubre proyectos de código abierto en tu móvil y en español.**
 
-¿Buscas una aplicación para leer cómics sin conexión y no sabes cómo se llama? Escribe lo que quieres hacer. Si solo te apetece curiosear, desliza las tarjetas hacia arriba o hacia abajo. Puedes empezar sin cuenta de GitHub.
+Pasa de un proyecto a otro como cuando ves vídeos cortos y abre el que te llame la atención. No hace falta registrarse ni saber el nombre del repositorio. Prueba con «una app para tomar notas sin conexión». Traduce los README del inglés al español sin conexión y vuelve al original para comprobar un paso de instalación o un término técnico.
 
 **[Descargar el APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Todos los archivos](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/es-mobile.svg">
-  <img src="preview/es.svg" width="100%" alt="Vista previa · Explora Desliza para descubrir proyectos · Busca y guarda Un toque para añadir a favoritos · Clasificaciones Del día o de todos los tiempos · Traducción sin conexión Lee en español los README en inglés">
+  <img src="preview/es.svg" width="100%" alt="Vista previa · ¿Primera vez en GitHub? Desliza hasta dar con algo que te guste · Busca en español Cuenta qué necesitas, aunque no sepas el nombre · Pensado para el móvil Desliza para cambiar de clasificación · Lee en español Interfaz en 12 idiomas · 9 paquetes sin conexión">
 </picture>
 
 <sub>Las posiciones y las estrellas se muestran a modo de ejemplo.</sub>

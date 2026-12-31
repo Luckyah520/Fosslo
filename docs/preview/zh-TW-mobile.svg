@@ -24,9 +24,9 @@
 </g>
 <g id="p0-heading">
 <g stroke="#151922" stroke-width="1" paint-order="stroke fill">
-<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">滑動探索</text>
+<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">第一次逛 GitHub？</text>
 </g>
-<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">不用登入，輕鬆逛 GitHub</text>
+<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">像滑短影音一樣，滑到喜歡的專案</text>
 </g>
 <g id="p0-frame">
 <rect x="44" y="249" width="452" height="836" rx="61" fill="#121828" opacity=".011"/>
@@ -135,9 +135,9 @@
 </g>
 <g id="p1-heading">
 <g stroke="#151922" stroke-width="1" paint-order="stroke fill">
-<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">搜尋與收藏</text>
+<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">用自己的話搜尋</text>
 </g>
-<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">找到好專案，點愛心收藏</text>
+<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">不知道名稱，說說想做什麼就好</text>
 </g>
 <g id="p1-frame">
 <rect x="44" y="249" width="452" height="836" rx="61" fill="#121828" opacity=".011"/>
@@ -169,7 +169,7 @@
 <rect x="14" y="63" width="396" height="65" rx="23" fill="#ffffff" />
 <circle cx="47" cy="93" r="10" fill="none" stroke="#596572" stroke-width="3"/>
 <path d="M54 101L62 109" fill="none" stroke="#596572" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<text x="81" y="105" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">notes</text>
+<text x="76" y="104" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">可以離線寫筆記的 App</text>
 <circle cx="378" cy="95" r="22" fill="#151922" />
 <path d="M369 95H386M379 87L387 95L379 103" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
 <text x="18" y="175" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">搜尋結果</text>
@@ -255,9 +255,9 @@
 </g>
 <g id="p2-heading">
 <g stroke="#151922" stroke-width="1" paint-order="stroke fill">
-<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">熱門排行</text>
+<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">為手機而設計</text>
 </g>
-<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">從今日熱門到歷年總榜</text>
+<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">左右滑動切換榜單，點愛心收藏</text>
 </g>
 <g id="p2-frame">
 <rect x="44" y="249" width="452" height="836" rx="61" fill="#121828" opacity=".011"/>
@@ -399,9 +399,9 @@
 </g>
 <g id="p3-heading">
 <g stroke="#151922" stroke-width="1" paint-order="stroke fill">
-<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">離線翻譯</text>
+<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">輕鬆讀英文文件</text>
 </g>
-<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">沒網路也能讀英文 README</text>
+<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">12 種介面語言 · 9 種離線翻譯套件</text>
 </g>
 <g id="p3-frame">
 <rect x="44" y="249" width="452" height="836" rx="61" fill="#121828" opacity=".011"/>

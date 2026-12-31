@@ -24,9 +24,9 @@
 </g>
 <g id="p0-heading">
 <g stroke="#151922" stroke-width="1" paint-order="stroke fill">
-<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">見つける</text>
+<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">GitHub が初めてでも</text>
 </g>
-<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">スワイプで GitHub を巡る</text>
+<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">スワイプして気になるものを探そう</text>
 </g>
 <g id="p0-frame">
 <rect x="44" y="249" width="452" height="836" rx="61" fill="#121828" opacity=".011"/>
@@ -135,9 +135,9 @@
 </g>
 <g id="p1-heading">
 <g stroke="#151922" stroke-width="1" paint-order="stroke fill">
-<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">検索と保存</text>
+<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">日本語で検索</text>
 </g>
-<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">気になるプロジェクトに「いいね」</text>
+<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="21.3" font-weight="400" text-anchor="middle" letter-spacing="0">名前がわからなくても、やりたいことで探せる</text>
 </g>
 <g id="p1-frame">
 <rect x="44" y="249" width="452" height="836" rx="61" fill="#121828" opacity=".011"/>
@@ -169,7 +169,7 @@
 <rect x="14" y="63" width="396" height="65" rx="23" fill="#ffffff" />
 <circle cx="47" cy="93" r="10" fill="none" stroke="#596572" stroke-width="3"/>
 <path d="M54 101L62 109" fill="none" stroke="#596572" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<text x="81" y="105" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">notes</text>
+<text x="76" y="104" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="18.6" font-weight="400" text-anchor="start" letter-spacing="0">オフラインで使えるメモアプリ</text>
 <circle cx="378" cy="95" r="22" fill="#151922" />
 <path d="M369 95H386M379 87L387 95L379 103" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
 <text x="18" y="175" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">検索結果</text>
@@ -255,9 +255,9 @@
 </g>
 <g id="p2-heading">
 <g stroke="#151922" stroke-width="1" paint-order="stroke fill">
-<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">ランキング</text>
+<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">スマホで片手操作</text>
 </g>
-<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">今日の話題から歴代の人気作まで</text>
+<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="24.8" font-weight="400" text-anchor="middle" letter-spacing="0">横にスワイプしてランキングを切り替え</text>
 </g>
 <g id="p2-frame">
 <rect x="44" y="249" width="452" height="836" rx="61" fill="#121828" opacity=".011"/>
@@ -399,9 +399,9 @@
 </g>
 <g id="p3-heading">
 <g stroke="#151922" stroke-width="1" paint-order="stroke fill">
-<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="51" font-weight="700" text-anchor="middle" letter-spacing="-1.2">オフライン翻訳</text>
+<text x="270" y="103" fill="#151922" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="46.5" font-weight="700" text-anchor="middle" letter-spacing="-1.2">英語の文書を日本語で</text>
 </g>
-<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="26" font-weight="400" text-anchor="middle" letter-spacing="0">英語の README を日本語で</text>
+<text x="270" y="158" fill="#596572" font-family="Arial, Segoe UI, Noto Sans, Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Microsoft YaHei, sans-serif" font-size="25.4" font-weight="400" text-anchor="middle" letter-spacing="0">表示は12言語、オフライン翻訳は9言語</text>
 </g>
 <g id="p3-frame">
 <rect x="44" y="249" width="452" height="836" rx="61" fill="#121828" opacity=".011"/>

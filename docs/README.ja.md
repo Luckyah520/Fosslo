@@ -2,15 +2,15 @@
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
-**スマホで GitHub を眺めながら、気になるオープンソースのプロジェクトを見つけよう。**
+**GitHub が初めてでも、スマホで気軽にオープンソースのプロジェクトを探せます。**
 
-「オフラインでマンガを読める Android アプリが欲しい」。そんなときは、アプリ名がわからなくても、やりたいことをそのまま検索できます。特に探しものがない日は、カードを上下にスワイプしてみてください。GitHub にログインせずに使えます。
+ショート動画を見るように上下にスワイプして、気になるプロジェクトを見つけましょう。登録は不要です。名前を知らなくても「オフラインで使えるメモアプリ」と日本語で検索できます。英語の README は端末上で日本語に翻訳でき、インストール手順や専門用語はいつでも原文で確認できます。
 
 **[APK をダウンロード · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [配布ファイル一覧](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/ja-mobile.svg">
-  <img src="preview/ja.svg" width="100%" alt="画面イメージ · 見つける スワイプで GitHub を巡る · 検索と保存 気になるプロジェクトに「いいね」 · ランキング 今日の話題から歴代の人気作まで · オフライン翻訳 英語の README を日本語で">
+  <img src="preview/ja.svg" width="100%" alt="画面イメージ · GitHub が初めてでも スワイプして気になるものを探そう · 日本語で検索 名前がわからなくても、やりたいことで探せる · スマホで片手操作 横にスワイプしてランキングを切り替え · 英語の文書を日本語で 表示は12言語、オフライン翻訳は9言語">
 </picture>
 
 <sub>画面はイメージです。順位とスター数は一例です。</sub>

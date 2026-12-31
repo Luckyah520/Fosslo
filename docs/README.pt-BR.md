@@ -2,15 +2,15 @@
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · **Português (Brasil)** · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
-**Descubra projetos de código aberto enquanto navega pelo GitHub no Android.**
+**Primeira vez no GitHub? Descubra projetos de código aberto no celular e leia tudo no seu ritmo, em português.**
 
-Quer um app para ler quadrinhos offline, mas não sabe o nome de nenhum? É só escrever o que você precisa. Se estiver a fim de explorar, deslize os cartões para cima e para baixo. Dá para começar sem uma conta no GitHub.
+Deslize de um projeto para outro como faria com vídeos curtos. Gostou de um? Toque para saber mais. Você não precisa criar uma conta nem saber o nome do repositório. Experimente buscar “um app para fazer anotações offline”. Traduza os READMEs do inglês para o português sem internet e volte ao original para conferir uma etapa da instalação ou um termo técnico.
 
 **[Baixar o APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Todos os arquivos](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/pt-BR-mobile.svg">
-  <img src="preview/pt-BR.svg" width="100%" alt="Prévia do app · Descubra Explore o GitHub deslizando a tela · Busca e favoritos Salve um projeto com um toque · Rankings Do dia ou de todos os tempos · Tradução offline Leia em português os READMEs em inglês">
+  <img src="preview/pt-BR.svg" width="100%" alt="Prévia do app · Chegando ao GitHub? Deslize até achar um projeto que você curta · Busque em português Descreva o que você quer fazer · Feito para o celular Deslize para o lado e mude de ranking · Leia em português Interface em 12 idiomas · 9 pacotes offline">
 </picture>
 
 <sub>As posições no ranking e o número de estrelas são ilustrativos.</sub>

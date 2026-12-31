@@ -2,15 +2,15 @@
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
-**휴대폰으로 GitHub를 둘러보다 마음에 드는 오픈 소스 프로젝트를 발견해 보세요.**
+**GitHub가 처음이어도 괜찮아요. 휴대폰에서 카드를 넘기며 관심 가는 오픈 소스 프로젝트를 찾아보세요.**
 
-오프라인에서 만화를 볼 수 있는 안드로이드 앱을 찾고 계신가요? 이름을 몰라도 원하는 기능을 그대로 검색해 보세요. 찾는 게 딱히 없다면 카드를 위아래로 넘기며 구경해도 좋아요. GitHub에 로그인하지 않아도 됩니다.
+짧은 영상을 보듯 위아래로 넘기다가 눈길이 가는 프로젝트를 열어 보세요. 회원 가입도, 저장소 이름도 필요 없어요. ‘오프라인에서 쓸 수 있는 메모 앱’처럼 한국어로 검색해 보세요. 영문 README는 휴대폰에서 오프라인으로 번역하고, 설치 방법이나 전문 용어가 궁금할 때 원문과 대조할 수 있습니다.
 
 **[APK 다운로드 · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [전체 배포 파일](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/ko-mobile.svg">
-  <img src="preview/ko.svg" width="100%" alt="화면 예시 · 프로젝트 탐색 카드를 넘기며 GitHub 둘러보기 · 검색과 저장 마음에 들면 하트를 누르세요 · 인기 순위 오늘의 인기작부터 역대 순위까지 · 오프라인 번역 영문 README를 한국어로 읽기">
+  <img src="preview/ko.svg" width="100%" alt="화면 예시 · GitHub가 처음이라면 짧은 영상을 넘기듯 프로젝트를 만나 보세요 · 한국어로 검색 이름을 몰라도 원하는 기능만 적어 보세요 · 한 손으로 가볍게 옆으로 밀어 순위를 바꾸고 하트로 저장해요 · 영문 문서도 한국어로 화면 언어 12개 · 오프라인 번역 9개 언어">
 </picture>
 
 <sub>화면 속 순위와 별표 수는 예시입니다.</sub>

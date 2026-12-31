@@ -2,15 +2,15 @@
 
 [English](../README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
-**在手机上逛 GitHub，顺手收下喜欢的开源项目。**
+**第一次用 GitHub？在手机上刷到喜欢的开源项目，用中文读懂英文文档。**
 
-想找个能离线看漫画的安卓应用，却不知道该搜什么名字？把需求直接写进搜索框就行。也可以上下滑卡片，看看最近有哪些好玩的项目。打开就能逛，无需登录。
+不用注册，也不用记住仓库名。像刷视频一样上下滑动，遇到感兴趣的项目就点开看。也可以直接搜「能离线写笔记的应用」。遇到英文 README，可以在手机上离线翻译成中文。想看懂安装步骤、弄清专业术语，还能随时切回原文核对。
 
 **[下载 APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [查看全部发布文件](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/zh-CN-mobile.svg">
-  <img src="preview/zh-CN.svg" width="100%" alt="界面示意 · 滑卡发现 无需登录，随手逛 GitHub · 搜索收藏 找到好项目，点一下爱心 · 热门榜单 从今日热门到历史总榜 · 离线翻译 英文 README，断网也能读">
+  <img src="preview/zh-CN.svg" width="100%" alt="界面示意 · 第一次逛 GitHub？ 像刷视频一样，上下滑着找项目 · 用自己的话搜 不知道项目名，描述需求就行 · 专为手机设计 左右滑动切榜，点个爱心就能存 · 轻松读英文文档 12 种界面语言 · 9 种离线翻译包">
 </picture>
 
 <sub>界面示意图，排名和星数为示例。</sub>

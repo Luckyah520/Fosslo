@@ -2,15 +2,15 @@
 
 **English** · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-TW.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [Español](docs/README.es.md) · [Русский](docs/README.ru.md) · [Português (Brasil)](docs/README.pt-BR.md) · [Português (Portugal)](docs/README.pt-PT.md) · [Italiano](docs/README.it.md)
 
-**Discover open-source projects on GitHub, one swipe at a time.**
+**New to GitHub? Swipe through projects on your phone and read about them in your language.**
 
-Know what you want an app to do, but not what it’s called? Describe what you need, or swipe through public repositories until something catches your eye. You can start exploring without a GitHub account.
+Browse projects like you’d scroll through short videos. Stop when one catches your eye, or type what you need, like “an app for offline notes”. You don’t need an account or a repository name. If you work in another language, translate an English README on your phone and check setup steps or technical terms against the original.
 
 **[Download the APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [All release files](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="docs/preview/en-mobile.svg">
-  <img src="docs/preview/en.svg" width="100%" alt="App previews · Discover Swipe through GitHub · Search Save a find with one tap · Rankings From today to all time · Offline translation Read English READMEs in your language">
+  <img src="docs/preview/en.svg" width="100%" alt="App previews · New to GitHub? Swipe until a project catches your eye · Search your way Describe what you need in your language · Built for phones Swipe between rankings, tap to save · Read in your language 12 interface languages · 9 offline packs">
 </picture>
 
 <sub>Interface illustrations with sample rankings and star counts.</sub>

@@ -2,15 +2,15 @@
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Français** · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
-**Parcourez GitHub du bout des doigts et découvrez des projets libres sur Android.**
+**Vous débutez sur GitHub ? Découvrez des projets libres sur votre téléphone, en français.**
 
-Vous cherchez une appli Android pour lire des BD hors ligne, sans connaître son nom ? Décrivez ce que vous voulez faire. Et si vous avez juste envie de flâner, faites défiler les projets. Pas besoin de compte GitHub.
+Faites défiler les projets comme des vidéos courtes et ouvrez ceux qui vous plaisent. Pas besoin de compte ni de connaître le nom du dépôt. Essayez « une appli de notes hors ligne ». Traduisez les README anglais en français sur votre téléphone, même sans connexion, puis revenez à l’original pour vérifier une étape d’installation ou un terme technique.
 
 **[Télécharger l’APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Tous les fichiers](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/fr-mobile.svg">
-  <img src="preview/fr.svg" width="100%" alt="Aperçu de l’application · Découvrir Faites défiler les projets sur GitHub · Rechercher Un cœur pour garder vos trouvailles · Classements Du jour ou de tous les temps · Traduction hors ligne Lisez les README anglais en français">
+  <img src="preview/fr.svg" width="100%" alt="Aperçu de l’application · Débuts sur GitHub ? Faites défiler les projets à votre rythme · Cherchez en français Décrivez ce que vous voulez faire · Pensé pour le mobile Glissez pour changer de classement · Lisez en français 12 langues d’interface · 9 packs hors ligne">
 </picture>
 
 <sub>Les classements et le nombre d’étoiles sont donnés à titre d’exemple.</sub>

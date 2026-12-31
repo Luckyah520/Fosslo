@@ -2,15 +2,15 @@
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · **Italiano**
 
-**Esplora GitHub dal telefono e scopri nuovi progetti open source.**
+**È la prima volta che usi GitHub? Scopri progetti open source dal telefono e leggine le descrizioni in italiano.**
 
-Cerchi un’app per leggere fumetti offline su Android, ma non sai come si chiama? Scrivi cosa vorresti fare. Se invece hai voglia di curiosare, scorri le schede verso l’alto o verso il basso. Puoi iniziare anche senza un account GitHub.
+Scorri i progetti come faresti con i video brevi e apri quelli che ti incuriosiscono. Non serve un account e non devi conoscere il nome del repository. Prova a cercare «un’app per prendere appunti offline». Puoi tradurre i README dall’inglese all’italiano senza connessione e tornare al testo originale per verificare un passaggio dell’installazione o un termine tecnico.
 
 **[Scarica l’APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Tutti i file](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/it-mobile.svg">
-  <img src="preview/it.svg" width="100%" alt="Anteprima dell’app · Esplora Scorri i progetti su GitHub · Cerca e salva Un tocco per aggiungere ai preferiti · Classifiche Da quella del giorno a quella di sempre · Traduzione offline Leggi in italiano i README in inglese">
+  <img src="preview/it.svg" width="100%" alt="Anteprima dell’app · Prima volta su GitHub? Scorri i progetti come fossero brevi video · Cerca in italiano Descrivi quello che vorresti fare · Pensato per il telefono Scorri di lato per cambiare classifica · Leggi in italiano Interfaccia in 12 lingue · 9 pacchetti offline">
 </picture>
 
 <sub>Le posizioni in classifica e il numero di stelle sono a titolo di esempio.</sub>

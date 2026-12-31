@@ -2,15 +2,15 @@
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
-**Entdecke Open-Source-Projekte auf GitHub, direkt auf deinem Android-Smartphone.**
+**Neu auf GitHub? Entdecke Open-Source-Projekte auf deinem Smartphone, auf Deutsch.**
 
-Du suchst eine Android-App, mit der du unterwegs ohne Internet Comics lesen kannst? Beschreib einfach, was du vorhast. Zum Stöbern kannst du auch durch die Projektkarten wischen. Ein GitHub-Konto brauchst du dafür nicht.
+Wische wie bei kurzen Videos von Projekt zu Projekt und bleib dort hängen, wo es spannend wird. Du brauchst kein Konto und musst keinen Projektnamen kennen. Such einfach nach „eine Notiz-App für unterwegs ohne Internet“. Englische READMEs kannst du offline übersetzen und bei Installationsschritten oder Fachbegriffen jederzeit im Original nachsehen.
 
 **[APK herunterladen · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Alle Dateien](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/de-mobile.svg">
-  <img src="preview/de.svg" width="100%" alt="App-Vorschau · Entdecken Durch GitHub-Projekte blättern · Suchen Mit einem Tipp als Favorit speichern · Ranglisten Vom Tagestrend bis zur Gesamtwertung · Offline übersetzen Englische READMEs auf Deutsch lesen">
+  <img src="preview/de.svg" width="100%" alt="App-Vorschau · Neu auf GitHub? Wisch dich durch die Projekte · Auf Deutsch suchen Beschreib einfach, was du brauchst · Fürs Handy gemacht Seitlich wischen, um die Rangliste zu wechseln · Auf Deutsch lesen 12 Menüsprachen · 9 Offline-Sprachpakete">
 </picture>
 
 <sub>Die Abbildungen zeigen beispielhafte Platzierungen und Sterne.</sub>

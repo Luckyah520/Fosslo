@@ -2,15 +2,15 @@
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · **Português (Portugal)** · [Italiano](README.it.md)
 
-**Explore o GitHub no telemóvel e descubra projetos de código aberto ao seu ritmo.**
+**É a primeira vez que usa o GitHub? Descubra projetos de código aberto no telemóvel e leia as descrições em português.**
 
-Procura uma aplicação para ler banda desenhada sem ligação à Internet e não sabe o nome? Descreva o que pretende fazer. Se lhe apetecer apenas espreitar as novidades, percorra os cartões para cima ou para baixo. Pode começar sem iniciar sessão no GitHub.
+Deslize de um projeto para o seguinte como faria ao ver vídeos curtos. Abra os que lhe despertarem a curiosidade. Não precisa de criar conta nem de saber o nome do repositório. Experimente pesquisar «uma aplicação para tirar notas sem Internet». Pode traduzir os README de inglês para português sem ligação à Internet e consultar o original para confirmar um passo da instalação ou um termo técnico.
 
 **[Transferir o APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Todos os ficheiros](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/pt-PT-mobile.svg">
-  <img src="preview/pt-PT.svg" width="100%" alt="Pré-visualização · Descobrir Percorra os projetos do GitHub · Pesquisa e favoritos Guarde um projeto com um toque · Classificações Do dia ou de sempre · Tradução offline Leia em português os README em inglês">
+  <img src="preview/pt-PT.svg" width="100%" alt="Pré-visualização · À descoberta do GitHub Percorra os projetos ao seu ritmo · Pesquise em português Basta descrever o que procura · Feito para o telemóvel Deslize para o lado para mudar de classificação · Leia em português Interface em 12 idiomas · 9 pacotes offline">
 </picture>
 
 <sub>As classificações e o número de estrelas são meramente ilustrativos.</sub>

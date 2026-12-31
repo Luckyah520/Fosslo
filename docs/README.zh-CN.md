@@ -1,0 +1,39 @@
+# <img src="icon.svg" width="48" height="48" alt=""> Fosslo
+
+[English](../README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
+
+**在手机上逛 GitHub，顺手收下喜欢的开源项目。**
+
+想找个能离线看漫画的安卓应用，却不知道该搜什么名字？把需求直接写进搜索框就行。也可以上下滑卡片，看看最近有哪些好玩的项目。打开就能逛，无需登录。
+
+**[下载 APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [查看全部发布文件](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+
+Android 9 及以上 · ARM64 · 建议更新 Android 系统 WebView
+
+用手机下载安装上面的 APK 即可。只有自己编译时才需要两个 ZIP 压缩包。
+
+## v0.70 有哪些功能
+
+**点个爱心，接着往下看。** 搜索结果、排行榜和项目详情页都能直接加喜欢。在哪儿点，另外两处都会跟着更新，返回列表也不用从头找。喜欢保存在手机上，只有单独操作 GitHub Star 才会改动远端星标。
+
+**发现还没火起来的项目。** 推荐里偶尔会出现星数不高、最近仍在更新的项目。右滑喜欢，左滑标记不感兴趣。想换换口味，可以清除兴趣侧写，喜欢、不感兴趣记录和 GitHub Star 都会保留。
+
+**知道名字就直搜，想看趋势就翻榜。** 可以搜 `Muse`，也可以用 `topic:android language:Kotlin` 筛选。日榜、周榜、月榜、年榜和总榜都能看，刷新失败时会优先展示已有缓存。
+
+**把界面调成自己喜欢的样子。** 12 种界面语言、5 套预设主题，还能自己选壁纸、调模糊、配色和字号。配好的主题可以导出，也能重新导入。
+
+## 离线读英文 README
+
+先下载对应的 Bergamot 语言包，就能在手机上把英文简介和 README 译成简体中文、日语、韩语、法语、德语、西班牙语、俄语、葡萄牙语或意大利语。获取新项目和文档仍需联网。使用在线翻译时，待译文本会发给 Google。
+
+想先看摘要，或针对文档追问几句，可以按需下载或导入 Qwen2.5-1.5B-Instruct（Q4_K_M，约 1.12 GB）。模型通过 llama.cpp 在本机运行，安装后会保留你选好的翻译模式。建议预留 1.5 GB 存储空间，运行内存至少 4 GB，6 GB 以上更合适。重要信息请对照原文核实。
+
+## 连接 GitHub
+
+用令牌连接账号后，公开仓库的 Star 会和本机喜欢一起显示。隐藏导入的项目只影响 Fosslo 里的列表。请妥善保管令牌和备份文件。
+
+---
+
+[从源码构建 (EN)](../BUILD.md) · [反馈问题](https://github.com/Luckyah520/Fosslo/issues) · [GPL-3.0](../LICENSE) · [第三方组件](../THIRD_PARTY_NOTICES.md) · [免责声明](../DISCLAIMER.md)
+
+Fosslo 是独立开发的第三方 Android 客户端，与 GitHub、Microsoft、Qwen 和 Mozilla 均无官方隶属关系。

@@ -1,0 +1,9 @@
+Mozilla Firefox Translations / Bergamot. See bergamot-license.txt (MPL 2.0).
+Loader source: https://github.com/mozilla-firefox/firefox/tree/main/toolkit/components/translations/bergamot-translator
+Engine source: https://github.com/browsermt/bergamot-translator
+Mozilla translations-wasm v3.0, revision 1de4a085d3a7afb625c51a60aabb5ad298e4059f
+https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-wasm/records
+Optional models from https://github.com/mozilla/translations
+https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records
+Model files downloaded separately from https://firefox-settings-attachments.cdn.mozilla.net/
+See localmt/languages.json in the source distribution for exact file locations and digests.

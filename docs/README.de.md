@@ -1,0 +1,39 @@
+# <img src="icon.svg" width="48" height="48" alt=""> Fosslo
+
+[English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
+
+**Entdecke Open-Source-Projekte auf GitHub, direkt auf deinem Android-Smartphone.**
+
+Du suchst eine Android-App, mit der du unterwegs ohne Internet Comics lesen kannst? Beschreib einfach, was du vorhast. Zum Stöbern kannst du auch durch die Projektkarten wischen. Ein GitHub-Konto brauchst du dafür nicht.
+
+**[APK herunterladen · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Alle Dateien](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+
+Ab Android 9 · ARM64 · Aktuelle Version von Android System WebView empfohlen
+
+Lade die APK auf dein Smartphone und öffne sie zur Installation. Die beiden ZIP-Dateien brauchst du nur, wenn du die App selbst kompilieren möchtest.
+
+## Das bietet v0.70
+
+**Merken und weiterlesen.** Tippe in der Suche, in einer Rangliste oder auf der Projektseite auf das Herz. Der neue Stand ist überall sichtbar und du bleibst an derselben Stelle. Deine Favoriten sind auf dem Gerät gespeichert. Sterne auf GitHub änderst du nur über die separate Sternfunktion.
+
+**Kleine Projekte entdecken.** In den Empfehlungen tauchen hin und wieder aktive Projekte mit wenigen Sternen auf. Wische nach rechts für einen Favoriten, nach links, wenn dich das Projekt nicht interessiert. Beim Zurücksetzen deiner Interessen bleiben Favoriten, ausgeblendete Projekte und GitHub-Sterne erhalten.
+
+**Gezielt suchen oder Trends verfolgen.** Gib einen Namen wie `Muse` ein oder grenze die Suche mit `topic:android language:Kotlin` ein. Es gibt Tages-, Wochen-, Monats- und Jahresranglisten sowie eine Gesamtwertung. Schlägt die Aktualisierung fehl, zeigt Fosslo die zuletzt gespeicherte Liste an, sofern vorhanden.
+
+**Die Ansicht anpassen.** Zur Auswahl stehen 12 Sprachen und 5 Designs. Du kannst Hintergrundbild, Unschärfe, Farben und Schriftgröße anpassen und dein Design importieren oder exportieren.
+
+## Englische READMEs offline lesen
+
+Lade ein Bergamot-Sprachpaket herunter, um englische Beschreibungen und READMEs offline zu übersetzen. Zur Auswahl stehen Deutsch, vereinfachtes Chinesisch, Japanisch, Koreanisch, Französisch, Spanisch, Russisch, Portugiesisch und Italienisch. Neue Inhalte werden über das Internet geladen. Bei der Onlineübersetzung geht der zu übersetzende Text an Google.
+
+Für Zusammenfassungen und Fragen zum Text kannst du Qwen2.5-1.5B-Instruct (Q4_K_M, ca. 1,12 GB) herunterladen oder importieren. Das Modell läuft mit llama.cpp auf dem Gerät. Deine Übersetzungseinstellung bleibt erhalten. Plane 1,5 GB freien Speicherplatz und mindestens 4 GB Arbeitsspeicher ein, besser 6 GB. Prüfe wichtige Angaben im Original.
+
+## GitHub-Konto verbinden
+
+Verbindest du dein Konto über ein Token, erscheinen öffentliche Repositories, denen du einen Stern gegeben hast, neben deinen Favoriten. Blendest du einen Eintrag in Fosslo aus, bleibt der Stern auf GitHub erhalten. Bewahre Token und Sicherungskopien sicher auf.
+
+---
+
+[Selbst kompilieren (EN)](../BUILD.md) · [Problem melden](https://github.com/Luckyah520/Fosslo/issues) · [GPL-3.0](../LICENSE) · [Drittanbieter](../THIRD_PARTY_NOTICES.md) · [Hinweise](../DISCLAIMER.md)
+
+Fosslo ist ein unabhängiger Android-Client und steht in keiner offiziellen Verbindung zu GitHub, Microsoft, Qwen oder Mozilla.

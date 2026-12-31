@@ -1,0 +1,39 @@
+# <img src="icon.svg" width="48" height="48" alt=""> Fosslo
+
+[English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
+
+**スマホで GitHub を眺めながら、気になるオープンソースのプロジェクトを見つけよう。**
+
+「オフラインでマンガを読める Android アプリが欲しい」。そんなときは、アプリ名がわからなくても、やりたいことをそのまま検索できます。特に探しものがない日は、カードを上下にスワイプしてみてください。GitHub にログインせずに使えます。
+
+**[APK をダウンロード · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [配布ファイル一覧](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+
+Android 9 以上 · ARM64 · Android システムの WebView は最新版を推奨
+
+スマホで上の APK をダウンロードし、開いてインストールしてください。2つの ZIP ファイルは自分でビルドする場合にのみ必要です。
+
+## v0.70 でできること
+
+**一覧を開いたまま「いいね」。** 検索結果、ランキング、プロジェクトの詳細画面のどこでハートを押しても、ほかの画面に反映されます。「いいね」は端末に保存されます。GitHub のスターを変更するには、別途スターの操作が必要です。
+
+**まだ知られていないプロジェクトに出会う。** おすすめには、スターが少なくても最近更新されたプロジェクトがときどき登場します。右にスワイプで「いいね」、左で「興味なし」。おすすめの傾向をリセットしても、この履歴や GitHub のスターは残ります。
+
+**名前で探す、ランキングから選ぶ。** `Muse` のような名前や `topic:android language:Kotlin` などの条件で検索できます。ランキングは日間、週間、月間、年間、総合の5種類。更新できないときは、前回のデータがあれば表示します。
+
+**読みやすい画面に。** 表示言語は12種類、テーマは5種類。壁紙やぼかし、配色、文字サイズも調整でき、テーマの書き出しや読み込みにも対応しています。
+
+## 英語の README をオフラインで読む
+
+Bergamot の言語パックをダウンロードすると、英語の紹介文や README を端末上で翻訳できます。翻訳先は日本語、中国語（簡体字）、韓国語、フランス語、ドイツ語、スペイン語、ロシア語、ポルトガル語、イタリア語です。新しい情報の取得には通信が必要です。オンライン翻訳を選ぶと、翻訳する文章が Google に送信されます。
+
+要点をつかんだり、文書の内容について質問したりするには、任意で Qwen2.5-1.5B-Instruct（Q4_K_M、約1.12 GB）をダウンロードするか、手元のファイルを読み込めます。llama.cpp を使って端末上で動作し、翻訳の設定は変わりません。空き容量は1.5 GB、メモリは4 GB以上（推奨6 GB以上）が目安です。重要な情報は原文でもご確認ください。
+
+## GitHub との連携
+
+トークンでアカウントを連携すると、スターを付けた公開リポジトリも「いいね」に表示されます。ここで非表示にしても GitHub のスターは外れません。トークンとバックアップは大切に保管してください。
+
+---
+
+[ソースからビルド (EN)](../BUILD.md) · [不具合を報告](https://github.com/Luckyah520/Fosslo/issues) · [GPL-3.0](../LICENSE) · [サードパーティ製ソフトウェア](../THIRD_PARTY_NOTICES.md) · [免責事項](../DISCLAIMER.md)
+
+Fosslo は独立して開発された Android アプリです。GitHub、Microsoft、Qwen、Mozilla の公式アプリではありません。

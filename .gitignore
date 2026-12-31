@@ -1,0 +1,27 @@
+classes/
+jdk/
+bt/
+sdk/
+node_modules/
+*.p12
+*.jks
+*.keystore
+pass.txt
+*.apk
+*.dex
+.env*
+*.log
+
+build-web/
+
+# Local credentials and build artifacts
+.private/
+*.pem
+*.key
+*.pfx
+*.idsig
+*.zip
+lib/arm64-v8a/
+outputs/
+local.properties
+__pycache__/

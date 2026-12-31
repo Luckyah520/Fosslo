@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <path d="M24,0 L84,0 Q108,0 108,24 L108,84 Q108,108 84,108 L24,108 Q0,108 0,84 L0,24 Q0,0 24,0 Z" fill="#D5DDE6"/>
+<g transform="translate(54 54) scale(0.92 0.92) translate(-54 -54)">
+<g transform="rotate(-10 47 52)">
+  <path d="M32,21 H61 A9,9 0 0,1 70,30 V74 A9,9 0 0,1 61,83 H32 A9,9 0 0,1 23,74 V30 A9,9 0 0,1 32,21 Z" fill="#AEB9C7"/>
+</g>
+<g transform="rotate(8 57 52)">
+  <path d="M41.5,20 H71.5 A9.5,9.5 0 0,1 81,29.5 V74.5 A9.5,9.5 0 0,1 71.5,84 H41.5 A9.5,9.5 0 0,1 32,74.5 V29.5 A9.5,9.5 0 0,1 41.5,20 Z" fill="#FFFFFF"/>
+  <path d="M47.5,63.2 A4.8,4.8 0 1,1 47.49,63.2 Z" fill="none" stroke="#1C222B" stroke-width="3.5"/>
+  <path d="M47.5,63 V44.5 Q47.5,38 54,38 H63" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47.5,55 Q47.5,51.5 53,51.5 H60.5" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.5,47.9 A3.6,3.6 0 1,1 62.49,47.9 Z" fill="#1C222B"/>
+  <path d="M69,31.2 Q69,38 75.8,38 Q69,38 69,44.8 Q69,38 62.2,38 Q69,38 69,31.2 Z" fill="none" stroke="#1C222B" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

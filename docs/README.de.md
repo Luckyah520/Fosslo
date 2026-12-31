@@ -29,7 +29,7 @@ Lade die APK auf dein Smartphone und öffne sie zur Installation. Die beiden ZIP
 
 **Gezielt suchen oder Trends verfolgen.** Gib einen Namen wie `Muse` ein oder grenze die Suche mit `topic:android language:Kotlin` ein. Es gibt Tages-, Wochen-, Monats- und Jahresranglisten sowie eine Gesamtwertung. Schlägt die Aktualisierung fehl, zeigt Fosslo die zuletzt gespeicherte Liste an, sofern vorhanden.
 
-**Die Ansicht anpassen.** Zur Auswahl stehen 12 Sprachen und 5 Designs. Du kannst Hintergrundbild, Unschärfe, Farben und Schriftgröße anpassen und dein Design importieren oder exportieren.
+**Die Ansicht anpassen.** Wähle aus 12 Benutzeroberflächensprachen und fünf vorgefertigten Designs. Im Anpassungsstudio kannst du Hintergrundbild und Unschärfe, Farben, Schrift und Schriftgröße, Eckenradius sowie Stil und Farben des App-Symbols ändern. Designs lassen sich als JSON exportieren und später wieder importieren.
 
 ## Englische READMEs offline lesen
 

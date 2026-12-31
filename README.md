@@ -29,7 +29,7 @@ To install Fosslo, download and open the APK on your phone. You only need the tw
 
 **Find a tool your way.** Search for a name like `Muse`, try “an offline comic reader for Android”, or use filters like `topic:android language:Kotlin`. Browse daily, weekly, monthly, yearly and all-time rankings. If a refresh fails, you can still see the cached list when available.
 
-**Make it yours.** Choose from 12 interface languages and five themes, or adjust the wallpaper, blur, colors and type size. You can export and import your theme.
+**Make it yours.** Choose from 12 interface languages and five preset themes. In the customization studio, change the wallpaper and blur, color tokens, font and type size, corner radius, and the app icon style and colors. Export a theme as JSON and import it again later.
 
 ## Reading offline
 

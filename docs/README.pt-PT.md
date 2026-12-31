@@ -29,7 +29,7 @@ Para instalar o Fosslo, transfira o APK e abra-o no telemóvel. Só precisa dos 
 
 **Pesquise pelo nome ou consulte as tendências.** Experimente `Muse` ou aplique filtros como `topic:android language:Kotlin`. Há classificações diárias, semanais, mensais, anuais e uma classificação geral. Se a atualização falhar, verá a última lista guardada, caso exista.
 
-**Personalize a interface.** Escolha entre 12 idiomas e 5 temas. Pode ajustar a imagem de fundo, a desfocagem, as cores e o tamanho do texto, bem como importar e exportar temas.
+**Personalize a interface.** Escolha entre 12 idiomas e cinco temas predefinidos. No estúdio de personalização, pode ajustar a imagem de fundo e a desfocagem, as cores, o tipo e o tamanho da letra, o raio dos cantos e o estilo e as cores do ícone da aplicação. Exporte o tema em JSON e importe-o novamente mais tarde.
 
 ## Ler um README sem ligação à Internet
 

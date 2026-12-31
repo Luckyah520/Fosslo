@@ -29,7 +29,7 @@ Per installare Fosslo, scarica e apri il file APK sul telefono. I due archivi ZI
 
 **Cerca per nome o dai un’occhiata alle tendenze.** Prova con `Muse` oppure usa filtri come `topic:android language:Kotlin`. Puoi consultare le classifiche del giorno, della settimana, del mese, dell’anno e di sempre. Se l’aggiornamento non riesce, vedrai l’ultima classifica salvata, se disponibile.
 
-**Scegli l’aspetto che preferisci.** L’interfaccia è disponibile in 12 lingue, con 5 temi predefiniti. Puoi regolare lo sfondo, la sfocatura, i colori e le dimensioni del testo, oltre a importare ed esportare i temi.
+**Personalizza l’interfaccia.** Scegli tra 12 lingue e 5 temi predefiniti. Nell’editor di personalizzazione puoi cambiare sfondo e sfocatura, colori, font e dimensioni del testo, raggio degli angoli e stile e colori dell’icona dell’app. Esporta il tema in JSON e importalo di nuovo quando vuoi.
 
 ## Leggere un README offline
 

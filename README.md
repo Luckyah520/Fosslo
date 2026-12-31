@@ -2,9 +2,9 @@
 
 **English** · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-TW.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [Español](docs/README.es.md) · [Русский](docs/README.ru.md) · [Português (Brasil)](docs/README.pt-BR.md) · [Português (Portugal)](docs/README.pt-PT.md) · [Italiano](docs/README.it.md)
 
-**New to GitHub? Swipe through projects on your phone and read about them in your language.**
+**Fosslo is a local-first Android GitHub client for people who do not primarily use English.**
 
-Browse projects like you’d scroll through short videos. Stop when one catches your eye, or type what you need, like “an app for offline notes”. You don’t need an account or a repository name. If you work in another language, translate an English README on your phone and check setup steps or technical terms against the original.
+Its main screen is an interest-based feed. Swipe through open-source projects like short videos, like or skip them, and let your interests shape what appears next. Search in your own words, then translate English READMEs offline and check technical terms against the original.
 
 **[Download the APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [All release files](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 

@@ -2,9 +2,9 @@
 
 [English](../README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
-**第一次用 GitHub？在手机上刷到喜欢的开源项目，用中文读懂英文文档。**
+**Fosslo 是面向非英语母语者的本地优先 Android GitHub 客户端。**
 
-不用注册，也不用记住仓库名。像刷视频一样上下滑动，遇到感兴趣的项目就点开看。也可以直接搜「能离线写笔记的应用」。遇到英文 README，可以在手机上离线翻译成中文。想看懂安装步骤、弄清专业术语，还能随时切回原文核对。
+首页是按兴趣组织的推荐流，像刷短视频一样上下滑动开源项目。可以点喜欢或不感兴趣，让后续推荐越来越贴合自己的兴趣。也能用自己的话搜索项目，在手机上离线翻译英文 README，并随时对照原文核对专业术语。
 
 **[下载 APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [查看全部发布文件](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 

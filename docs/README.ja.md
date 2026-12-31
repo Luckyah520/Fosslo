@@ -6,7 +6,7 @@
 
 ショート動画を見るように上下にスワイプして、気になるプロジェクトを見つけましょう。登録は不要です。名前を知らなくても「オフラインで使えるメモアプリ」と日本語で検索できます。英語の README は端末上で日本語に翻訳でき、インストール手順や専門用語はいつでも原文で確認できます。
 
-**[APK をダウンロード · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [配布ファイル一覧](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[APK をダウンロード · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [配布ファイル一覧](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/ja-mobile.svg">
@@ -19,7 +19,9 @@ Android 9 以上 · ARM64 · Android システムの WebView は最新版を推�
 
 スマホで上の APK をダウンロードし、開いてインストールしてください。2つの ZIP ファイルは自分でビルドする場合にのみ必要です。
 
-## v0.70 でできること
+**0.70.1** · 検索欄、興味プロフィール、テーマ選択の読み上げが表示言語に合わせて切り替わります。端末の言語が未対応の場合、翻訳モードの説明は英語で表示されます。翻訳先の設定は変わりません。
+
+## v0.70.1 でできること
 
 **一覧を開いたまま「いいね」。** 検索結果、ランキング、プロジェクトの詳細画面のどこでハートを押しても、ほかの画面に反映されます。「いいね」は端末に保存されます。GitHub のスターを変更するには、別途スターの操作が必要です。
 

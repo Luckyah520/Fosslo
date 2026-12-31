@@ -6,7 +6,7 @@
 
 不用注册，也不用记住仓库名。像刷视频一样上下滑动，遇到感兴趣的项目就点开看。也可以直接搜「能离线写笔记的应用」。遇到英文 README，可以在手机上离线翻译成中文。想看懂安装步骤、弄清专业术语，还能随时切回原文核对。
 
-**[下载 APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [查看全部发布文件](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[下载 APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [查看全部发布文件](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/zh-CN-mobile.svg">
@@ -19,7 +19,9 @@ Android 9 及以上 · ARM64 · 建议更新 Android 系统 WebView
 
 用手机下载安装上面的 APK 即可。只有自己编译时才需要两个 ZIP 压缩包。
 
-## v0.70 有哪些功能
+**0.70.1** · 修复了搜索框、兴趣侧写和主题选择的读屏语言。手机系统语言不在支持列表时，翻译模式说明会使用英文，原来选好的翻译目标保持不变。
+
+## v0.70.1 有哪些功能
 
 **点个爱心，接着往下看。** 搜索结果、排行榜和项目详情页都能直接加喜欢。在哪儿点，另外两处都会跟着更新，返回列表也不用从头找。喜欢保存在手机上，只有单独操作 GitHub Star 才会改动远端星标。
 

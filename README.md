@@ -6,7 +6,7 @@
 
 Browse projects like you’d scroll through short videos. Stop when one catches your eye, or type what you need, like “an app for offline notes”. You don’t need an account or a repository name. If you work in another language, translate an English README on your phone and check setup steps or technical terms against the original.
 
-**[Download the APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [All release files](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[Download the APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [All release files](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="docs/preview/en-mobile.svg">
@@ -19,7 +19,9 @@ Android 9 or later · ARM64 · An up-to-date Android System WebView
 
 To install Fosslo, download and open the APK on your phone. You only need the two ZIP files if you plan to build the app yourself.
 
-## What’s in v0.70
+**0.70.1** · Screen readers now use the interface language for search, the interest profile and theme selection. If your phone’s language isn’t supported, translation settings use English while keeping your selected translation target.
+
+## What’s in v0.70.1
 
 **Save a project without losing your place.** Tap the heart in search results, in a ranking, or on the project page. It updates across all three views. Your likes stay on your phone. Only a separate GitHub Star action changes a star on GitHub.
 

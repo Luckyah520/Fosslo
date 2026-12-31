@@ -1202,7 +1202,7 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
  #rankList .rankLike svg{width:16px;height:16px}
 }
 </style><script src="/briefing.js"></script><script src="/offline.js"></script><script src="/marked.js"></script><script src="/purify.js"></script><script src="/community.js"></script><script src="/discovery.js"></script>
-<div id=app><div id=wallLayer aria-hidden=true></div><div id=screen><header><button id=channelBtn type=button aria-expanded=false></button><button id=rankBtn><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19v-7M12 19V4M19 19V9"/></svg>排行榜</button><button id=dislikedBtn type=button hidden>不感兴趣</button><button id=account type=button>Star 设置</button><div id=channelPanel hidden><nav id=tabs></nav></div></header><section id=dislikedMini hidden aria-label="不感兴趣项目"><div class=miniHead><span id=dislikedMiniHead>不感兴趣的项目 · 点击恢复推荐</span><span id=dislikedTotal>0 项</span></div><div id=dislikedList></div></section><div id=msg></div><div id=proxyTip hidden role=status aria-live=polite><span class=proxyDot aria-hidden=true></span><span id=proxyTipTxt></span><span id=proxyTipActions><button id=proxyTipClose type=button></button><button id=proxyTipNever type=button></button></span></div><main id=feed class=snap></main><div id=pinchHud hidden aria-live=polite><svg viewBox="0 0 52 52" aria-hidden=true><circle class=ringTrack cx=26 cy=26 r=20 /><circle id=pinchArc class=ringArc cx=26 cy=26 r=20 stroke-dasharray="125.66" stroke-dashoffset="125.66" /><g class="pinchChev pinchL"><path d="M12 22l4.5 4L12 30"/><path d="M8 26h8.5"/></g><g class="pinchChev pinchR"><path d="M40 22l-4.5 4 4.5 4"/><path d="M44 26h-8.5"/></g><circle class=pinchCore cx=26 cy=26 r=2.4 /><g class=pinchOk><path d="M33.5 24.5a7.5 7.5 0 1 0 1.1 5.2"/><path d="M33.5 19.5v5h-5"/></g></svg><span id=pinchLabel>双指合拢换一批</span></div>
+<div id=app><div id=wallLayer aria-hidden=true></div><div id=screen><header><button id=channelBtn type=button aria-expanded=false></button><button id=rankBtn><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19v-7M12 19V4M19 19V9"/></svg>排行榜</button><button id=dislikedBtn type=button hidden>不感兴趣</button><button id=account type=button>Star 设置</button><div id=channelPanel hidden><nav id=tabs></nav></div></header><section id=dislikedMini hidden aria-labelledby=dislikedMiniHead><div class=miniHead><span id=dislikedMiniHead>不感兴趣的项目 · 点击恢复推荐</span><span id=dislikedTotal>0 项</span></div><div id=dislikedList></div></section><div id=msg></div><div id=proxyTip hidden role=status aria-live=polite><span class=proxyDot aria-hidden=true></span><span id=proxyTipTxt></span><span id=proxyTipActions><button id=proxyTipClose type=button></button><button id=proxyTipNever type=button></button></span></div><main id=feed class=snap></main><div id=pinchHud hidden aria-live=polite><svg viewBox="0 0 52 52" aria-hidden=true><circle class=ringTrack cx=26 cy=26 r=20 /><circle id=pinchArc class=ringArc cx=26 cy=26 r=20 stroke-dasharray="125.66" stroke-dashoffset="125.66" /><g class="pinchChev pinchL"><path d="M12 22l4.5 4L12 30"/><path d="M8 26h8.5"/></g><g class="pinchChev pinchR"><path d="M40 22l-4.5 4 4.5 4"/><path d="M44 26h-8.5"/></g><circle class=pinchCore cx=26 cy=26 r=2.4 /><g class=pinchOk><path d="M33.5 24.5a7.5 7.5 0 1 0 1.1 5.2"/><path d="M33.5 19.5v5h-5"/></g></svg><span id=pinchLabel>双指合拢换一批</span></div>
 <section id=rankPage class=fullpage hidden>
  <div class=rankHead>
   <div class=rankTitle><button id=rankBack type=button aria-label="返回发现">发现</button><button id=rankPeriodBtn type=button aria-expanded=false aria-controls=rankMenu><span>排行榜</span><em id=rankPeriodLabel>日榜</em><i class=chev aria-hidden=true></i></button><button id=rankRefresh>刷新</button></div>
@@ -1215,7 +1215,7 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
 </section>
 <section id=searchPage class=fullpage hidden>
  <div class=searchTop><h1>搜索</h1>
- <form id=search><label for=term><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width=20 height=20><circle cx=10 cy=10 r="7"/><path d="m15 15 6 6"/></svg></label><input id=term type=search enterkeyhint=search maxlength=120 aria-label="搜索 GitHub" placeholder="搜索 GitHub 项目" autocomplete=off><button type=submit>搜索</button></form>
+ <form id=search><label for=term><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width=20 height=20><circle cx=10 cy=10 r="7"/><path d="m15 15 6 6"/></svg></label><input id=term type=search enterkeyhint=search maxlength=120 placeholder="搜索 GitHub 项目" autocomplete=off><button type=submit>搜索</button></form>
  <div id=aiSearchRow><button type=button id=aiSearchToggle aria-pressed=false>AI 理解需求搜</button><span id=aiSearchHint hidden></span></div></div>
  <div id=searchBody><div id=discovery><div id=aiSearchDemos hidden><button type=button data-demo="能离线看漫画的安卓开源软件">离线看漫画安卓</button><button type=button data-demo="局域网给手机传文件的免费工具">局域网传文件</button><button type=button data-demo="好用的本地 Markdown 知识库笔记">本地知识库笔记</button></div><div id=recentBlock hidden><div class=sectionTitle><h2>最近搜索</h2><button id=clearHistory>清空</button></div><div id=recent></div></div>
  <h2>按类别浏览</h2><div id=browseTopics></div>
@@ -1226,8 +1226,8 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
 </section>
 <section id=likesPage class=fullpage hidden>
  <div class=likesHead><div class=likesTitle><h1>我的喜欢</h1><span id=likesCountBadge>0</span></div><button id=likesDislikedBtn type=button>不感兴趣 (0)</button></div>
- <div id=likesDislikedWrap hidden><section class=likesMini aria-label="不感兴趣项目"><div class=miniHead><span id=likesDislikedHead>不感兴趣的项目 · 点击恢复推荐</span><span id=likesDislikedTotal>0 项</span></div><div id=likesDislikedList></div></section></div>
- <section id=tasteCard aria-label="兴趣印象侧写"></section>
+ <div id=likesDislikedWrap hidden><section class=likesMini aria-labelledby=likesDislikedHead><div class=miniHead><span id=likesDislikedHead>不感兴趣的项目 · 点击恢复推荐</span><span id=likesDislikedTotal>0 项</span></div><div id=likesDislikedList></div></section></div>
+ <section id=tasteCard aria-labelledby=tasteTitle></section>
  <div id=starImport hidden><span id=starProgress role=status></span><button type=button id=starRefresh></button></div>
  <div id=likesGrid></div>
  <button type=button id=likesMore hidden></button>
@@ -1244,7 +1244,7 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
  <div class=group><button class=setting id=profile><i class=symbol><img id=profileAvatarImg alt="" referrerpolicy=no-referrer hidden></i><div class=profileMain><strong id=handle>登录 GitHub 账号</strong><small id=profileHint></small></div><em class=profileBadge id=profileBadge>未登录</em><span class=profileChevron>›</span></button><button class=setting id=quotaOpen><span id=quotaLabel>GitHub 公开请求额度</span><span>›</span></button></div>
  <h2 id=themeHeading>外观与主题</h2>
  <div class=group id=themeGroup>
-  <div id=themeGrid role=group aria-label="主题配色">
+  <div id=themeGrid role=group aria-labelledby=themeHeading>
    <button type=button class=themeSwatch data-theme-id=silver aria-pressed=true><span class=themeDots><i class=themeChip style="background:#e9edf2"></i><i class=themeChip style="background:#ffffff"></i><i class="themeChip dot" style="background:#1c222b"></i></span><span class=themeName>冷银工业</span></button>
    <button type=button class=themeSwatch data-theme-id=obsidian aria-pressed=false><span class=themeDots><i class=themeChip style="background:#0b0d11"></i><i class=themeChip style="background:#151820"></i><i class="themeChip dot" style="background:#eef2f7"></i></span><span class=themeName>暗夜曜石</span></button>
    <button type=button class=themeSwatch data-theme-id=slate aria-pressed=false><span class=themeDots><i class=themeChip style="background:#e7eef5"></i><i class=themeChip style="background:#fafcfe"></i><i class="themeChip dot" style="background:#264f73"></i></span><span class=themeName>深海黛蓝</span></button>
@@ -1304,18 +1304,18 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
  <div class=group>
  <button class=setting id=legalOpen><span id=legalLabel>使用须知、版权与免责同意书</span><span>›</span></button>
  </div>
- <section id=supportCard aria-label="支持开源计划">
+ <section id=supportCard aria-labelledby=supportTitle>
   <div class=supTop><div class=supIcon aria-hidden=true><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.8 1.4 6.8L12 17.3 5.9 20.7l1.4-6.8-5.1-4.8 6.9-.8z"/></svg></div><div><strong id=supportTitle>支持 Fosslo 开源计划</strong><small id=supportDesc>完全开源免费 · 如果觉得好用，欢迎到 GitHub 给我们点一颗 Star</small></div></div>
   <button type=button id=supportStarBtn>★ 给 Fosslo 点 Star</button>
  </section>
- <div class=version>Fosslo · 0.70</div>
+ <div class=version>Fosslo · 0.70.1</div>
 </section>
 </div><footer><button id=home class=on>发现</button><button id=find>搜索</button><button id=fav>喜欢</button><button id=prefs>设置</button></footer></div>
 
 <dialog id=langSheet aria-label="翻译为哪种语言">
  <div class=langSheetWrap>
-  <div class=langSheetHead><h2>翻译为哪种语言</h2><button type=button class=sheet-close id=langSheetClose aria-label="关闭"></button></div>
-  <div class=langList id=langList role=radiogroup aria-label="目标语言列表"></div>
+  <div class=langSheetHead><h2 id=langSheetTitle>翻译为哪种语言</h2><button type=button class=sheet-close id=langSheetClose aria-label="关闭"></button></div>
+  <div class=langList id=langList role=radiogroup aria-labelledby=langSheetTitle></div>
  </div>
 </dialog>
 
@@ -1344,7 +1344,7 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
   </div>
  </div>
 </dialog>
-<dialog id=dislikedSheet aria-label="不感兴趣项目">
+<dialog id=dislikedSheet aria-labelledby=dislikedHeadText>
  <div class=dislikedShell>
   <div class=dislikedPageHead><button type=button class=dislikedBack id=dislikedBack>← 返回</button><div class=dislikedHeadTitle><span id=dislikedHeadText>不感兴趣</span><span id=dislikedPageCount>0</span></div><button type=button id=dislikedClearAll hidden>全部恢复</button></div>
   <div id=dislikedPageList></div>
@@ -1352,19 +1352,19 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
 </dialog>
 
 <dialog id=confirmSheet aria-labelledby=confirmMsg><div class=confirmBody id=confirmMsg></div><div class=confirmActs><button type=button id=confirmCancel>取消</button><button type=button id=confirmOk class=on>确定</button></div></dialog>
-<dialog id=extSheet aria-label="打开外部链接">
+<dialog id=extSheet aria-labelledby=extTitle>
  <div class=uniHead><div class=uniIcon aria-hidden=true><svg viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-9 9M19 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4"/></svg></div><div><div class=uniTitle id=extTitle>用默认浏览器打开外链？</div><div class=uniSub id=extHost></div></div></div>
  <div class=uniUrlBox id=extUrl></div>
  <div class=uniActs><button type=button id=extOpen>用默认浏览器打开</button><button type=button id=extCancel>取消</button></div>
 </dialog>
-<dialog id=mirrorSheet aria-label="网络与镜像加速提示">
+<dialog id=mirrorSheet aria-labelledby=mirrorSheetTitle>
  <div class=uniHead><div class=uniIcon aria-hidden=true><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg></div><div><div class=uniTitle id=mirrorSheetTitle>网络与镜像加速提示</div><div class=uniSub id=mirrorSheetSub>直连 GitHub 受限</div></div></div>
  <div class=uniDesc id=mirrorSheetDesc>检测到当前网络直连 GitHub 受限。是否允许使用镜像加速加载图片与模型？
 
 建议使用代理网络以获得完整图片与更稳定体验；随时可在「设置 → 允许使用镜像加速」中切换。</div>
  <div class=uniActs><button type=button id=mirrorAllow>允许使用镜像加速</button><button type=button id=mirrorDeny>仅直连（我已开代理）</button></div>
 </dialog>
-<dialog id=dlSheet aria-label="下载文件">
+<dialog id=dlSheet aria-labelledby=dlTitle>
  <div class=dlHandle aria-hidden=true></div>
  <div class=dlHead><span class=dlTitle id=dlTitle>准备下载</span><button type=button class=dlClose id=dlClose aria-label="关闭">×</button></div>
  <div class=dlCard>
@@ -1390,7 +1390,7 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
  </div>
 </dialog>
 <button type=button id=dlFab hidden><span class="dlDot run"></span><span id=dlFabText>下载中</span></button>
-<dialog id=tour aria-label="使用教程">
+<dialog id=tour aria-labelledby=tourOpen>
  <div class=tourBar><span id=tourCount role=status></span><button id=tourSkip>跳过</button></div>
  <div id=tourPages>
   <div>
@@ -1456,7 +1456,7 @@ html.ime-open #searchPage .searchTop{padding-top:6px}
   <div>
    <h2 id=tourS6H>先选几个感兴趣的分类</h2>
    <p id=tourS6P1>可多选，首页推荐会优先给你推送这些方向的开源项目，以后随时可改。</p>
-   <div id=tourTopics role=group aria-label="选择感兴趣的分类"></div>
+   <div id=tourTopics role=group aria-labelledby=tourS6H></div>
    <div id=tourPickHint>不选也可以，默认混合推荐热门项目</div>
   </div>
  </div>
@@ -2064,7 +2064,7 @@ function renderTasteCard(){
  const sig=_lang2+':'+p.likedCount+':'+p.dislikedCount+':'+p.readCount+':'+p.dims.map(d=>d.name).join(',')+':'+p.avoided.join(',')+':'+(p.styleTraits||[]).join(',')
  const hasAi=typeof aiReady!=='undefined'&&aiReady
  const aiSaved=tasteAiCache.sig===sig?tasteAiCache.text:''
- box.innerHTML='<div class=tasteHead><span class=tasteLabel>'+esc(at?.tasteTitle||'你的兴趣侧写')+'</span><span class=tasteArchetype>'+esc(p.archetype)+'</span></div>'+
+ box.innerHTML='<div class=tasteHead><span class=tasteLabel id=tasteTitle>'+esc(at?.tasteTitle||'你的兴趣侧写')+'</span><span class=tasteArchetype>'+esc(p.archetype)+'</span></div>'+
   '<p class=tasteSummary>'+esc(p.summary)+'</p>'+
   (p.dims.length?'<div class=tasteBars>'+p.dims.map(d=>'<div class=tasteBarRow><span class=tasteBarName>'+esc(d.name)+'</span><div class=tasteBarTrack><div class=tasteBarFill style="width:'+d.pct+'%"></div></div><span class=tasteBarPct>'+d.pct+'%</span></div>').join('')+'</div>':'')+
   ((p.styleTraits?.length||p.topLangs.length||p.avoided.length)?'<div class=tasteMetaRow>'+
@@ -4265,7 +4265,15 @@ function applyNewUiI18n(){
  $('localeRow').firstChild.nodeValue=project.language
  if($('account')&&!(linked&&accountProfile?.login))$('account').textContent=project.stars
  document.querySelector('#discovery > h2').textContent=project.categories
- if(typeof target==='string'&&target)document.documentElement.lang=target
+ // Label the interface in the language it actually renders. Keep the original
+ // target for translating repository content, including unsupported UI locales.
+ const uiLang=target==='pt-PT'||Object.prototype.hasOwnProperty.call(newUiI18n,target)?target:'en'
+ document.documentElement.lang=uiLang==='pt'?'pt-BR':uiLang
+ $('term').setAttribute('aria-label',u.aiSearchDefaultPh)
+ const closeLabels={'zh-CN':'关闭','zh-TW':'關閉',en:'Close',ja:'閉じる',ko:'닫기',fr:'Fermer',de:'Schließen',es:'Cerrar',ru:'Закрыть',pt:'Fechar','pt-PT':'Fechar',it:'Chiudi'}
+ for(const id of ['langSheetClose','dlClose','advCloseBtn','photoClose']){
+  if($(id))$(id).setAttribute('aria-label',closeLabels[uiLang]||closeLabels.en)
+ }
  const surface=surfaceT()
  const sort=searchSortCopy()
  const filters=$('catBar').querySelector('.catSort')
@@ -4567,7 +4575,7 @@ function redrawMode(){
   'pt':['Modo inglês original — tradução por IA local não necessária.','Só IA local: o Qwen2.5 gera a tradução final direto, sem saltos no texto (100% offline).','Só IA local: baixe o modelo Qwen2.5 abaixo para ativar.','Offline + refino IA: rascunho instantâneo do Bergamot refinado depois pelo Qwen2.5 (100% offline).','Offline: tradução local instantânea com Mozilla Bergamot sem internet.','Google Online + refino IA: Google Tradutor primeiro, depois refinado pela IA local.','Google Online: usa o Google Tradutor online (requer rede/proxy acessível).'],
   'it':['Modalità inglese originale: traduzione IA locale non necessaria.','Solo IA locale: Qwen2.5 produce subito la traduzione finale senza salti di testo (100% offline).','Solo IA locale: scarica il modello Qwen2.5 qui sotto per attivarlo.','Offline + rifinitura IA: bozza istantanea Bergamot, poi rifinita localmente da Qwen2.5 (100% offline).','Offline: traduzione locale istantanea con Mozilla Bergamot senza rete.','Google Online + rifinitura IA: prima Google Traduttore, poi rifinitura locale con Qwen2.5.','Google Online: usa Google Traduttore online (richiede rete/proxy raggiungibile).']
  }
- const nm=noteMap[target]||noteMap[target==='pt-PT'?'pt':'zh-CN']||noteMap['zh-CN']
+ const nm=noteMap[target==='pt-PT'?'pt':target]||noteMap.en
  $('modeNote').textContent=useAI()?(!aiLangOk()?nm[0]:aiReady?nm[1]:nm[2]):local?(refineOn?nm[3]:nm[4]):(refineOn?nm[5]:nm[6])
  $('packAction').hidden=!supported
  const pack=offlinePackT()

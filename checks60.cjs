@@ -5,10 +5,10 @@ const m=fs.readFileSync('AndroidManifest.xml','utf8')
 const b=fs.readFileSync('build.ps1','utf8')
 
 // 1. Version & brand sync 0.61 (Fosslo)
-assert(h.includes('Fosslo · 0.70'),'index.html missing Fosslo · 0.70')
-assert(j.includes('FossloAndroid/0.70'),'Main.java UA missing 0.69')
-assert(m.includes('android:label="Fosslo"')&&m.includes('versionCode="70"')&&m.includes('versionName="0.70"'),'AndroidManifest missing Fosslo 0.69')
-assert(b.includes('Fosslo-0.70.apk'),'build.ps1 missing 0.69')
+assert(h.includes('Fosslo · 0.70.1'),'index.html missing Fosslo · 0.70.1')
+assert(j.includes('FossloAndroid/0.70.1'),'Main.java UA missing 0.69')
+assert(m.includes('android:label="Fosslo"')&&m.includes('versionCode="71"')&&m.includes('versionName="0.70.1"'),'AndroidManifest missing Fosslo 0.69')
+assert(b.includes('Fosslo-0.70.1.apk'),'build.ps1 missing 0.69')
 
 // 2. Main.java multilingual LocalAI support & cache isolation
 assert(j.includes('static String normLang(String lang)')&&j.includes('static String langLabel(String lang)'),'Main.java missing multilingual lang helpers')

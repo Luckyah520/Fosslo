@@ -809,7 +809,7 @@ public class Main extends Activity{
 
 
 
- static final String UA="FossloAndroid/0.70";
+ static final String UA="FossloAndroid/0.70.1";
  static String safePage(Uri u){String p=u.getQueryParameter("page");return p!=null&&p.matches("[1-9][0-9]{0,4}")?p:"1";}
  static boolean safePath(String p){return p!=null&&!p.contains("/../")&&!p.contains("/./")&&!p.endsWith("/..")&&!p.endsWith("/.");}
  WebResourceResponse reply(String s)throws Exception{return new WebResourceResponse("application/json","UTF-8",new ByteArrayInputStream(s.getBytes("UTF-8")));}

@@ -6,7 +6,7 @@
 
 짧은 영상을 보듯 위아래로 넘기다가 눈길이 가는 프로젝트를 열어 보세요. 회원 가입도, 저장소 이름도 필요 없어요. ‘오프라인에서 쓸 수 있는 메모 앱’처럼 한국어로 검색해 보세요. 영문 README는 휴대폰에서 오프라인으로 번역하고, 설치 방법이나 전문 용어가 궁금할 때 원문과 대조할 수 있습니다.
 
-**[APK 다운로드 · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [전체 배포 파일](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[APK 다운로드 · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [전체 배포 파일](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/ko-mobile.svg">
@@ -19,7 +19,9 @@ Android 9 이상 · ARM64 · Android 시스템 WebView 최신 버전 권장
 
 휴대폰에서 위 APK를 내려받아 열면 설치할 수 있습니다. ZIP 파일 두 개는 직접 빌드할 때만 필요합니다.
 
-## v0.70 주요 기능
+**0.70.1** · 검색창, 관심사 프로필, 테마 선택 항목을 화면 언어로 읽어 줍니다. 지원하지 않는 시스템 언어에서는 번역 모드 안내를 영어로 표시하며, 선택한 번역 언어는 그대로 유지합니다.
+
+## v0.70.1 주요 기능
 
 **보던 목록에서 바로 좋아요를 누르세요.** 검색 결과, 순위, 프로젝트 상세 화면 중 어디에서 하트를 눌러도 세 화면에 모두 반영됩니다. 좋아요는 휴대폰에 저장됩니다. GitHub의 별표는 별표 버튼을 따로 눌러야 바뀝니다.
 

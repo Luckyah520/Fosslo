@@ -6,7 +6,7 @@
 
 Deslize de um projeto para o seguinte como faria ao ver vídeos curtos. Abra os que lhe despertarem a curiosidade. Não precisa de criar conta nem de saber o nome do repositório. Experimente pesquisar «uma aplicação para tirar notas sem Internet». Pode traduzir os README de inglês para português sem ligação à Internet e consultar o original para confirmar um passo da instalação ou um termo técnico.
 
-**[Transferir o APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Todos os ficheiros](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[Transferir o APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [Todos os ficheiros](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/pt-PT-mobile.svg">
@@ -19,7 +19,9 @@ Android 9 ou posterior · ARM64 · Android System WebView atualizado
 
 Para instalar o Fosslo, transfira o APK e abra-o no telemóvel. Só precisa dos dois ficheiros ZIP se quiser compilar a aplicação.
 
-## O que inclui a versão 0.70
+**0.70.1** · O leitor de ecrã passa a usar o idioma da interface na pesquisa, no perfil de interesses e na escolha do tema. Se o idioma do telemóvel não for suportado, as indicações sobre a tradução aparecem em inglês. O idioma de destino mantém-se.
+
+## O que inclui a versão 0.70.1
 
 **Guarde um projeto sem sair da lista.** Toque no coração nos resultados da pesquisa, na classificação ou na página do projeto. A alteração fica visível nos três ecrãs e a lista mantém a posição. Os favoritos ficam guardados no telemóvel. Para alterar uma estrela no GitHub, utilize o botão próprio.
 

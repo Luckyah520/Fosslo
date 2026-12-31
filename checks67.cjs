@@ -5,10 +5,10 @@ const m = fs.readFileSync('AndroidManifest.xml', 'utf8')
 const b = fs.readFileSync('build.ps1', 'utf8')
 
 // 0. Version sync 0.67
-assert(h.includes('Fosslo · 0.70'), 'index.html missing Fosslo · 0.70')
-assert(j.includes('FossloAndroid/0.70'), 'Main.java UA missing 0.69')
-assert(m.includes('versionCode="70"') && m.includes('versionName="0.70"'), 'AndroidManifest missing 0.69')
-assert(b.includes('Fosslo-0.70.apk'), 'build.ps1 missing 0.69')
+assert(h.includes('Fosslo · 0.70.1'), 'index.html missing Fosslo · 0.70.1')
+assert(j.includes('FossloAndroid/0.70.1'), 'Main.java UA missing 0.69')
+assert(m.includes('versionCode="71"') && m.includes('versionName="0.70.1"'), 'AndroidManifest missing 0.69')
+assert(b.includes('Fosslo-0.70.1.apk'), 'build.ps1 missing 0.69')
 
 // 1. Bug #1 (High): Pure Local AI never hijacks feed .excerpt into offline draft, and append-card gates on aiDraftMode()
 assert(

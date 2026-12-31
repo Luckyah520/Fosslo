@@ -25,7 +25,7 @@ $secret=Join-Path $SigningRoot 'pass.txt'
 if(!(Test-Path -LiteralPath $key) -or !(Test-Path -LiteralPath $secret)){
  throw "Missing signing material. Put the original local.p12 and pass.txt in the signing directory. Do not generate a new key."
 }
-$out='../outputs/search-compat/Fosslo-0.70.apk'
+$out='../outputs/search-compat/Fosslo-0.70.1.apk'
 java -jar "$bt/lib/apksigner.jar" sign --ks $key --ks-pass "file:$secret" --v4-signing-enabled false --out $out aligned.apk
 CheckBuild
 java -jar "$bt/lib/apksigner.jar" verify --verbose $out

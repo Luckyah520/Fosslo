@@ -6,7 +6,7 @@
 
 Faites défiler les projets comme des vidéos courtes et ouvrez ceux qui vous plaisent. Pas besoin de compte ni de connaître le nom du dépôt. Essayez « une appli de notes hors ligne ». Traduisez les README anglais en français sur votre téléphone, même sans connexion, puis revenez à l’original pour vérifier une étape d’installation ou un terme technique.
 
-**[Télécharger l’APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Tous les fichiers](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[Télécharger l’APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [Tous les fichiers](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/fr-mobile.svg">
@@ -19,7 +19,9 @@ Android 9 ou version ultérieure · ARM64 · Android System WebView à jour
 
 Pour installer Fosslo, téléchargez puis ouvrez l’APK sur votre téléphone. Les deux archives ZIP servent uniquement à compiler l’application.
 
-## Au programme de la v0.70
+**0.70.1** · Le lecteur d’écran utilise désormais la langue de l’interface pour la recherche, le profil et le choix du thème. Si la langue du téléphone n’est pas prise en charge, les explications des modes de traduction s’affichent en anglais. La langue de traduction choisie reste inchangée.
+
+## Au programme de la v0.70.1
 
 **Gardez vos trouvailles sous la main.** Touchez le cœur dans les résultats de recherche, le classement ou la fiche du projet. Il se met à jour partout sans vous faire perdre le fil. Vos favoris restent sur le téléphone. Pour modifier une étoile sur GitHub, utilisez la commande dédiée.
 

@@ -6,7 +6,7 @@
 
 Wische wie bei kurzen Videos von Projekt zu Projekt und bleib dort hängen, wo es spannend wird. Du brauchst kein Konto und musst keinen Projektnamen kennen. Such einfach nach „eine Notiz-App für unterwegs ohne Internet“. Englische READMEs kannst du offline übersetzen und bei Installationsschritten oder Fachbegriffen jederzeit im Original nachsehen.
 
-**[APK herunterladen · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Alle Dateien](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[APK herunterladen · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [Alle Dateien](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/de-mobile.svg">
@@ -19,7 +19,9 @@ Ab Android 9 · ARM64 · Aktuelle Version von Android System WebView empfohlen
 
 Lade die APK auf dein Smartphone und öffne sie zur Installation. Die beiden ZIP-Dateien brauchst du nur, wenn du die App selbst kompilieren möchtest.
 
-## Das bietet v0.70
+**0.70.1** · Der Screenreader liest die Beschriftungen für Suche, Interessenprofil und Designauswahl in der Sprache der App vor. Wird deine Systemsprache nicht unterstützt, erscheinen die Hinweise zur Übersetzung auf Englisch. Die Zielsprache bleibt erhalten.
+
+## Das bietet v0.70.1
 
 **Merken und weiterlesen.** Tippe in der Suche, in einer Rangliste oder auf der Projektseite auf das Herz. Der neue Stand ist überall sichtbar und du bleibst an derselben Stelle. Deine Favoriten sind auf dem Gerät gespeichert. Sterne auf GitHub änderst du nur über die separate Sternfunktion.
 

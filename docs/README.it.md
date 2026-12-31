@@ -6,7 +6,7 @@
 
 Scorri i progetti come faresti con i video brevi e apri quelli che ti incuriosiscono. Non serve un account e non devi conoscere il nome del repository. Prova a cercare «un’app per prendere appunti offline». Puoi tradurre i README dall’inglese all’italiano senza connessione e tornare al testo originale per verificare un passaggio dell’installazione o un termine tecnico.
 
-**[Scarica l’APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Tutti i file](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[Scarica l’APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [Tutti i file](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/it-mobile.svg">
@@ -19,7 +19,9 @@ Android 9 o versioni successive · ARM64 · Android System WebView aggiornato
 
 Per installare Fosslo, scarica e apri il file APK sul telefono. I due archivi ZIP servono solo per compilare l’app.
 
-## Cosa trovi nella versione 0.70
+**0.70.1** · Il lettore di schermo usa la lingua dell’interfaccia per la ricerca, il profilo degli interessi e la scelta del tema. Se la lingua del telefono non è supportata, le spiegazioni delle modalità di traduzione appaiono in inglese. La lingua di destinazione resta invariata.
+
+## Cosa trovi nella versione 0.70.1
 
 **Salva un progetto senza uscire dalla lista.** Tocca il cuore nei risultati di ricerca, in classifica o nella scheda del progetto. La modifica compare in tutte e tre le schermate. I preferiti restano sul telefono. Per aggiungere o togliere una stella su GitHub, usa il pulsante dedicato.
 

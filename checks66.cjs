@@ -5,10 +5,10 @@ const m = fs.readFileSync('AndroidManifest.xml', 'utf8')
 const b = fs.readFileSync('build.ps1', 'utf8')
 
 // 1. Version sync 0.66
-assert(h.includes('Fosslo · 0.70'), 'index.html missing Fosslo · 0.70')
-assert(j.includes('FossloAndroid/0.70'), 'Main.java UA missing 0.69')
-assert(m.includes('versionCode="70"') && m.includes('versionName="0.70"'), 'AndroidManifest missing 0.69')
-assert(b.includes('Fosslo-0.70.apk'), 'build.ps1 missing 0.69')
+assert(h.includes('Fosslo · 0.70.1'), 'index.html missing Fosslo · 0.70.1')
+assert(j.includes('FossloAndroid/0.70.1'), 'Main.java UA missing 0.69')
+assert(m.includes('versionCode="71"') && m.includes('versionName="0.70.1"'), 'AndroidManifest missing 0.69')
+assert(b.includes('Fosslo-0.70.1.apk'), 'build.ps1 missing 0.69')
 
 // 2. Pure Cool Silver & Jet Ink Monochrome (zero AI-slop rainbow stripes, warm beige, or cheap blue)
 assert(h.includes('--bg-canvas:#e9edf2') && h.includes('--bg-surface:#ffffff') && h.includes('--accent:#1c222b'), 'pure monochrome tokens missing')

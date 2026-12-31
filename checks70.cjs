@@ -13,7 +13,7 @@ const j = fs.readFileSync('Main.java', 'utf8');
 assert(j.includes('CountDownLatch latch=new java.util.concurrent.CountDownLatch(1)') && j.includes('finished.incrementAndGet()==group.length'), 'README candidate groups must fetch concurrently with early winner release');
 assert(j.includes('latch.await(7000,'), 'README fetch must have a bounded 7s group timeout');
 assert(j.includes('if(non404.get()>0)break;'), 'rate limit / server errors must stop before trying extra groups');
-assert(j.includes('FossloAndroid/0.70') && j.includes('latch.countDown()'), 'Java version/UA 0.70');
+assert(j.includes('FossloAndroid/0.70.1') && j.includes('latch.countDown()'), 'Java version/UA 0.70.1');
 
 (async () => {
   const browser = await chromium.launch({ headless: true, channel: 'msedge' });

@@ -6,7 +6,7 @@
 
 像看短影音一樣上下滑動，看到喜歡的專案再點進去。不用註冊，也不用記住儲存庫名稱，直接搜尋「可以離線寫筆記的 App」就行。英文 README 可以下載語言套件後離線翻譯，需要確認安裝步驟或專有名詞時，隨時能切回原文。
 
-**[下載 APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [查看所有發行檔案](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
+**[下載 APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [查看所有發行檔案](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
 <picture>
   <source media="(max-width: 720px)" srcset="preview/zh-TW-mobile.svg">
@@ -19,7 +19,9 @@ Android 9 以上 · ARM64 · 建議將 Android System WebView 更新至最新版
 
 用手機下載並開啟上方的 APK 即可安裝。只有自行建置時才需要兩個 ZIP 壓縮檔。
 
-## v0.70 功能介紹
+**0.70.1** · 搜尋欄、興趣側寫和主題選單的朗讀語言會跟著介面切換。若手機的系統語言尚未支援，翻譯模式說明會以英文顯示，原本選擇的翻譯語言維持不變。
+
+## v0.70.1 功能介紹
 
 **點一下愛心，繼續往下看。** 在搜尋結果、排行榜和專案詳細頁面都能加入喜歡，三個地方的愛心會同步更新。喜歡清單存在手機裡。只有另外操作 GitHub Star，才會變更帳號上的星號。
 

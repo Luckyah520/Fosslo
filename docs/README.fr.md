@@ -8,6 +8,13 @@ Vous cherchez une appli Android pour lire des BD hors ligne, sans connaître son
 
 **[Télécharger l’APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Tous les fichiers](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/fr-mobile.svg">
+  <img src="preview/fr.svg" width="100%" alt="Aperçu de l’application · Faites défiler les projets · Un coup de cœur ? Gardez-le. · Les tendances en un clin d’œil · Traduisez hors ligne">
+</picture>
+
+<sub>Les classements et le nombre d’étoiles sont donnés à titre d’exemple.</sub>
+
 Android 9 ou version ultérieure · ARM64 · Android System WebView à jour
 
 Pour installer Fosslo, téléchargez puis ouvrez l’APK sur votre téléphone. Les deux archives ZIP servent uniquement à compiler l’application.

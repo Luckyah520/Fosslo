@@ -8,6 +8,13 @@
 
 **[下載 APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [查看所有發行檔案](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/zh-TW-mobile.svg">
+  <img src="preview/zh-TW.svg" width="100%" alt="介面示意 · 滑一滑卡片 輕鬆逛 GitHub · 找到好專案 點愛心收藏 · 打開排行榜 看看誰在竄紅 · 英文 README 離線也能翻譯">
+</picture>
+
+<sub>介面示意圖，排行與星號數僅供參考。</sub>
+
 Android 9 以上 · ARM64 · 建議將 Android System WebView 更新至最新版
 
 用手機下載並開啟上方的 APK 即可安裝。只有自行建置時才需要兩個 ZIP 壓縮檔。

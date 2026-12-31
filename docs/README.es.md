@@ -8,6 +8,13 @@
 
 **[Descargar el APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Todos los archivos](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/es-mobile.svg">
+  <img src="preview/es.svg" width="100%" alt="Vista previa · Desliza y explora GitHub · Encuentra y guarda · Descubre qué es tendencia · Traduce sin conexión">
+</picture>
+
+<sub>Las posiciones y las estrellas se muestran a modo de ejemplo.</sub>
+
 Android 9 o posterior · ARM64 · Android System WebView actualizado
 
 Para instalar Fosslo, descarga el APK y ábrelo en tu móvil. Los dos archivos ZIP solo son necesarios para compilar la aplicación.

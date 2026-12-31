@@ -8,6 +8,13 @@ Du suchst eine Android-App, mit der du unterwegs ohne Internet Comics lesen kann
 
 **[APK herunterladen · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Alle Dateien](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/de-mobile.svg">
+  <img src="preview/de.svg" width="100%" alt="App-Vorschau · Durch GitHub blättern · Suchen und gleich merken · Was ist gerade angesagt? · Offline übersetzen">
+</picture>
+
+<sub>Die Abbildungen zeigen beispielhafte Platzierungen und Sterne.</sub>
+
 Ab Android 9 · ARM64 · Aktuelle Version von Android System WebView empfohlen
 
 Lade die APK auf dein Smartphone und öffne sie zur Installation. Die beiden ZIP-Dateien brauchst du nur, wenn du die App selbst kompilieren möchtest.

@@ -8,6 +8,13 @@
 
 **[APK 다운로드 · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [전체 배포 파일](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/ko-mobile.svg">
+  <img src="preview/ko.svg" width="100%" alt="화면 예시 · 넘겨 보며 만나는 GitHub 프로젝트 · 검색하고 바로 저장하세요 · 인기 프로젝트를 순위로 한눈에 · 오프라인에서도 README 번역">
+</picture>
+
+<sub>화면 속 순위와 별표 수는 예시입니다.</sub>
+
 Android 9 이상 · ARM64 · Android 시스템 WebView 최신 버전 권장
 
 휴대폰에서 위 APK를 내려받아 열면 설치할 수 있습니다. ZIP 파일 두 개는 직접 빌드할 때만 필요합니다.

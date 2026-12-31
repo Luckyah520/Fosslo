@@ -8,6 +8,13 @@
 
 **[下载 APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [查看全部发布文件](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/zh-CN-mobile.svg">
+  <img src="preview/zh-CN.svg" width="100%" alt="界面示意 · 上下滑动 轻松逛 GitHub · 搜到喜欢的 点亮爱心 · 五大榜单 一眼看趋势 · 英文 README 离线也能翻">
+</picture>
+
+<sub>界面示意图，排名和星数为示例。</sub>
+
 Android 9 及以上 · ARM64 · 建议更新 Android 系统 WebView
 
 用手机下载安装上面的 APK 即可。只有自己编译时才需要两个 ZIP 压缩包。

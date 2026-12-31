@@ -1,0 +1,591 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1096" height="1936" viewBox="0 0 1096 1936" role="img" aria-label="Anteprima dell’app">
+<title>Fosslo · Anteprima dell’app</title>
+<g transform="translate(0 0) scale(1)" >
+<defs>
+<linearGradient id="p0bg" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#c7e1ff"/>
+<stop offset="1" stop-color="#86a3ff"/>
+</linearGradient>
+<linearGradient id="p0plane" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#3cbfa4"/>
+<stop offset="1" stop-color="#12737c"/>
+</linearGradient>
+<linearGradient id="p0edge" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#f4faff"/>
+<stop offset="1" stop-color="#445166"/>
+</linearGradient>
+<clipPath id="p0tile">
+<rect width="540" height="960" rx="28"/>
+</clipPath>
+<clipPath id="p0screen">
+<rect width="424" height="816" rx="46"/>
+</clipPath>
+</defs>
+<g clip-path="url(#p0tile)">
+<g id="p0-background">
+<rect x="0" y="0" width="540" height="960" rx="0" fill="url(#p0bg)" />
+<circle cx="450" cy="770" r="550" fill="none" stroke="#4c65ee" stroke-width="31" opacity="0.11"/>
+<circle cx="450" cy="770" r="498" fill="none" stroke="#4c65ee" stroke-width="31" opacity="0.21"/>
+<circle cx="450" cy="770" r="446" fill="none" stroke="#4c65ee" stroke-width="31" opacity="0.31"/>
+<circle cx="450" cy="770" r="394" fill="none" stroke="#4c65ee" stroke-width="31" opacity="0.41"/>
+<path d="M37 282 Q37 269 50 269 Q37 269 37 256 Q37 269 24 269Q37 269 37 282Z" fill="#13234f" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+</g>
+<g id="p0-heading">
+<g transform="translate(213 33) scale(0.29)" >
+  <path d="M24,0 L84,0 Q108,0 108,24 L108,84 Q108,108 84,108 L24,108 Q0,108 0,84 L0,24 Q0,0 24,0 Z" fill="#D5DDE6"/>
+<g transform="translate(54 54) scale(0.92 0.92) translate(-54 -54)">
+<g transform="rotate(-10 47 52)">
+  <path d="M32,21 H61 A9,9 0 0,1 70,30 V74 A9,9 0 0,1 61,83 H32 A9,9 0 0,1 23,74 V30 A9,9 0 0,1 32,21 Z" fill="#AEB9C7"/>
+</g>
+<g transform="rotate(8 57 52)">
+  <path d="M41.5,20 H71.5 A9.5,9.5 0 0,1 81,29.5 V74.5 A9.5,9.5 0 0,1 71.5,84 H41.5 A9.5,9.5 0 0,1 32,74.5 V29.5 A9.5,9.5 0 0,1 41.5,20 Z" fill="#FFFFFF"/>
+  <path d="M47.5,63.2 A4.8,4.8 0 1,1 47.49,63.2 Z" fill="none" stroke="#1C222B" stroke-width="3.5"/>
+  <path d="M47.5,63 V44.5 Q47.5,38 54,38 H63" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47.5,55 Q47.5,51.5 53,51.5 H60.5" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.5,47.9 A3.6,3.6 0 1,1 62.49,47.9 Z" fill="#1C222B"/>
+  <path d="M69,31.2 Q69,38 75.8,38 Q69,38 69,44.8 Q69,38 62.2,38 Q69,38 69,31.2 Z" fill="none" stroke="#1C222B" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<text x="252" y="58" fill="#13234f" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.5">Fosslo</text>
+<text x="270" y="132" fill="#13234f" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-1.2">Scorri i progetti</text>
+<text x="270" y="197" fill="#13234f" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-1.2">su GitHub</text>
+</g>
+<g id="p0-frame">
+<rect x="44" y="257" width="452" height="836" rx="61" fill="#121828" opacity=".026"/>
+<rect x="43" y="257" width="454" height="838" rx="62" fill="#121828" opacity=".026"/>
+<rect x="42" y="257" width="456" height="840" rx="63" fill="#121828" opacity=".026"/>
+<rect x="41" y="257" width="458" height="842" rx="64" fill="#121828" opacity=".026"/>
+<rect x="39" y="257" width="462" height="846" rx="66" fill="#121828" opacity=".026"/>
+<rect x="37" y="257" width="466" height="850" rx="68" fill="#121828" opacity=".026"/>
+<rect x="33" y="257" width="474" height="858" rx="72" fill="#121828" opacity=".026"/>
+<rect x="28" y="257" width="484" height="868" rx="77" fill="#121828" opacity=".026"/>
+<rect x="21" y="257" width="498" height="882" rx="84" fill="#121828" opacity=".026"/>
+<rect x="12" y="257" width="516" height="900" rx="93" fill="#121828" opacity=".026"/>
+<rect x="39" y="407" width="7" height="56" rx="3" fill="#475164" />
+<rect x="39" y="478" width="7" height="81" rx="3" fill="#475164" />
+<rect x="494" y="450" width="7" height="94" rx="3" fill="#475164" />
+<rect x="44" y="241" width="452" height="841" rx="60" fill="#1b2333" />
+<rect x="46" y="243" width="448" height="837" rx="58" fill="url(#p0edge)" />
+<rect x="49" y="246" width="442" height="831" rx="55" fill="#080b11" />
+<rect x="54" y="251" width="432" height="821" rx="50" fill="#12151b" />
+</g>
+<g transform="translate(58 255) scale(1)" id="p0-interface" clip-path="url(#p0screen)">
+<rect x="0" y="0" width="424" height="816" rx="0" fill="#edf1f6" />
+<text x="31" y="36" fill="#171c24" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">9:41</text>
+<path d="M319 25 Q331 15 343 25 L331 38Z M350 37 L364 21 V37Z" fill="#171c24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="373" y="23" width="21" height="13" rx="3" fill="#171c24" />
+<rect x="395" y="27" width="2" height="5" rx="1" fill="#171c24" />
+<circle cx="212" cy="29" r="8" fill="#07090d" />
+<circle cx="214" cy="27" r="2" fill="#373b46" />
+<text x="18" y="102" fill="#171c24" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Per te</text>
+<path d="M145 90l6 6 6-6" fill="none" stroke="#171c24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(183 80) scale(1)" >
+<path d="M1 20V10M10 20V0M19 20V6" fill="none" stroke="#171c24" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="214" y="100" fill="#171c24" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">Classifica</text>
+<rect x="333" y="71" width="79" height="41" rx="20.5" fill="#e7ecf2" />
+<text x="372.5" y="96.26" fill="#171c24" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="0">Opzioni</text>
+<rect x="14" y="130" width="396" height="484" rx="30" fill="#ffffff" />
+<g transform="translate(37 158) scale(1)" >
+<rect x="0" y="0" width="13" height="16" rx="2" fill="none" stroke="#596674" stroke-width="1.8"/>
+<path d="M4 1V16M8 5H10" fill="none" stroke="#596674" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="59" y="173" fill="#596674" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">localsend</text>
+<g transform="translate(299 168) scale(0.83)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#171c24" stroke="#171c24" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="315" y="174" fill="#171c24" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">68.4k</text>
+<text x="36" y="225" fill="#171c24" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="41" font-weight="700" text-anchor="start" letter-spacing="-1.3">LocalSend</text>
+<text x="37" y="262" fill="#171c24" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="20.6" font-weight="400" text-anchor="start" letter-spacing="0">Condividi file con i dispositivi vicini.</text>
+<g transform="translate(36 283) scale(1)" >
+<rect x="0" y="0" width="352" height="187" rx="20" fill="url(#p0plane)" />
+<circle cx="178" cy="99" r="52" fill="none" stroke="white" opacity=".18" stroke-width="1.7"/>
+<circle cx="178" cy="99" r="71" fill="none" stroke="white" opacity=".18" stroke-width="1.7"/>
+<circle cx="178" cy="99" r="90" fill="none" stroke="white" opacity=".18" stroke-width="1.7"/>
+<path d="M81 89 Q180 -25 279 86" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8" opacity=".95"/>
+<path d="M72 83L82 80L83 92 M268 83L280 88L283 75" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(42 66) scale(1) rotate(6 60 48)" >
+<rect x="0" y="0" width="125" height="85" rx="9" fill="#102939" />
+<rect x="5" y="5" width="115" height="75" rx="6" fill="#e5feff" />
+<rect x="10" y="11" width="104" height="64" rx="4" fill="#55b4ab" />
+<circle cx="59" cy="46" r="17" fill="#effff4" />
+<path d="M51 46L57 52L68 39" fill="none" stroke="#197661" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 81H125L140 91Q140 96 133 96H-7Q-14 96 -14 91Z" fill="#d6f4ef" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="46" y="85" width="32" height="4" rx="2" fill="#8caab8" />
+</g>
+<g transform="translate(235 52) scale(1) rotate(-10 31 55)" >
+<rect x="0" y="0" width="62" height="110" rx="12" fill="#102939" />
+<rect x="4" y="4" width="54" height="102" rx="9" fill="#e3faf1" />
+<circle cx="31" cy="9" r="2.1" fill="#12334b" />
+<circle cx="31" cy="55" r="18" fill="#25a98c" />
+<path d="M31 45V64 M22 55L31 64L40 55" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="99" width="18" height="3" rx="1.5" fill="#1d5555" />
+</g>
+<g transform="translate(151 23) scale(0.69) rotate(-12 39 31)" >
+<rect x="2" y="6" width="77" height="55" rx="9" fill="#182d57" opacity=".18"/>
+<path d="M0 9 Q0 0 9 0 H29 L39 10 H69 Q78 10 78 19 V51 Q78 59 70 59 H8 Q0 59 0 51Z" fill="#d07d2b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="6" y="13" width="65" height="39" rx="5" fill="#fff9db" />
+<path d="M0 26 Q0 20 8 20 H70 Q78 20 78 28 V52 Q78 60 70 60 H8 Q0 60 0 52Z" fill="#ffca63" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M8 27H31" fill="none" stroke="#fff5cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+<text x="38" y="515" fill="#596674" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">#android    #file-sharing    #flutter</text>
+<rect x="35" y="540" width="119" height="52" rx="26.0" fill="#171c24" />
+<text x="94.5" y="572.46" fill="#ffffff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="700" text-anchor="middle" letter-spacing="0">Leggi  ›</text>
+<circle cx="261" cy="566" r="22" fill="#e7ecf2" />
+<circle cx="311" cy="566" r="22" fill="#e7ecf2" />
+<circle cx="361" cy="566" r="22" fill="#e7ecf2" />
+<path d="M261 555Q247 555 250 570L248 577L255 574Q272 578 272 565Q272 555 261 555Z M256 565H266 M311 555V569 M305 564L311 570L317 564M301 571V576H321V571M350 573Q350 560 363 560V554L374 564L363 573V567Q355 567 350 573Z" fill="none" stroke="#596674" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="0" y="629" width="424" height="82" rx="0" fill="#ffffff" />
+<rect x="7" y="641" width="98" height="48" rx="17" fill="#e7ecf2" />
+<text x="56" y="671" fill="#171c24" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">Scopri</text>
+<text x="160" y="671" fill="#596674" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Cerca</text>
+<text x="264" y="671" fill="#596674" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Preferiti</text>
+<text x="368" y="671" fill="#596674" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Opzioni</text>
+<rect x="149" y="698" width="126" height="4" rx="2" fill="#171c24" />
+</g>
+</g>
+</g>
+<g transform="translate(556 0) scale(1)" >
+<defs>
+<linearGradient id="p1bg" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#232051"/>
+<stop offset="1" stop-color="#574293"/>
+</linearGradient>
+<linearGradient id="p1plane" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#3cbfa4"/>
+<stop offset="1" stop-color="#12737c"/>
+</linearGradient>
+<linearGradient id="p1edge" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#f4faff"/>
+<stop offset="1" stop-color="#445166"/>
+</linearGradient>
+<clipPath id="p1tile">
+<rect width="540" height="960" rx="28"/>
+</clipPath>
+<clipPath id="p1screen">
+<rect width="424" height="816" rx="46"/>
+</clipPath>
+</defs>
+<g clip-path="url(#p1tile)">
+<g id="p1-background">
+<rect x="0" y="0" width="540" height="960" rx="0" fill="url(#p1bg)" />
+<circle cx="72" cy="770" r="550" fill="none" stroke="#b09afe" stroke-width="31" opacity="0.11"/>
+<circle cx="72" cy="770" r="498" fill="none" stroke="#b09afe" stroke-width="31" opacity="0.21"/>
+<circle cx="72" cy="770" r="446" fill="none" stroke="#b09afe" stroke-width="31" opacity="0.31"/>
+<circle cx="72" cy="770" r="394" fill="none" stroke="#b09afe" stroke-width="31" opacity="0.41"/>
+<path d="M37 282 Q37 269 50 269 Q37 269 37 256 Q37 269 24 269Q37 269 37 282Z" fill="#ffffff" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+</g>
+<g id="p1-heading">
+<g transform="translate(213 33) scale(0.29)" >
+  <path d="M24,0 L84,0 Q108,0 108,24 L108,84 Q108,108 84,108 L24,108 Q0,108 0,84 L0,24 Q0,0 24,0 Z" fill="#D5DDE6"/>
+<g transform="translate(54 54) scale(0.92 0.92) translate(-54 -54)">
+<g transform="rotate(-10 47 52)">
+  <path d="M32,21 H61 A9,9 0 0,1 70,30 V74 A9,9 0 0,1 61,83 H32 A9,9 0 0,1 23,74 V30 A9,9 0 0,1 32,21 Z" fill="#AEB9C7"/>
+</g>
+<g transform="rotate(8 57 52)">
+  <path d="M41.5,20 H71.5 A9.5,9.5 0 0,1 81,29.5 V74.5 A9.5,9.5 0 0,1 71.5,84 H41.5 A9.5,9.5 0 0,1 32,74.5 V29.5 A9.5,9.5 0 0,1 41.5,20 Z" fill="#FFFFFF"/>
+  <path d="M47.5,63.2 A4.8,4.8 0 1,1 47.49,63.2 Z" fill="none" stroke="#1C222B" stroke-width="3.5"/>
+  <path d="M47.5,63 V44.5 Q47.5,38 54,38 H63" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47.5,55 Q47.5,51.5 53,51.5 H60.5" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.5,47.9 A3.6,3.6 0 1,1 62.49,47.9 Z" fill="#1C222B"/>
+  <path d="M69,31.2 Q69,38 75.8,38 Q69,38 69,44.8 Q69,38 62.2,38 Q69,38 69,31.2 Z" fill="none" stroke="#1C222B" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<text x="252" y="58" fill="#ffffff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.5">Fosslo</text>
+<text x="270" y="132" fill="#ffffff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-1.2">Cerca e salva</text>
+<text x="270" y="197" fill="#ffffff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-1.2">tra i preferiti</text>
+</g>
+<g id="p1-frame">
+<rect x="44" y="257" width="452" height="836" rx="61" fill="#121828" opacity=".026"/>
+<rect x="43" y="257" width="454" height="838" rx="62" fill="#121828" opacity=".026"/>
+<rect x="42" y="257" width="456" height="840" rx="63" fill="#121828" opacity=".026"/>
+<rect x="41" y="257" width="458" height="842" rx="64" fill="#121828" opacity=".026"/>
+<rect x="39" y="257" width="462" height="846" rx="66" fill="#121828" opacity=".026"/>
+<rect x="37" y="257" width="466" height="850" rx="68" fill="#121828" opacity=".026"/>
+<rect x="33" y="257" width="474" height="858" rx="72" fill="#121828" opacity=".026"/>
+<rect x="28" y="257" width="484" height="868" rx="77" fill="#121828" opacity=".026"/>
+<rect x="21" y="257" width="498" height="882" rx="84" fill="#121828" opacity=".026"/>
+<rect x="12" y="257" width="516" height="900" rx="93" fill="#121828" opacity=".026"/>
+<rect x="39" y="407" width="7" height="56" rx="3" fill="#475164" />
+<rect x="39" y="478" width="7" height="81" rx="3" fill="#475164" />
+<rect x="494" y="450" width="7" height="94" rx="3" fill="#475164" />
+<rect x="44" y="241" width="452" height="841" rx="60" fill="#1b2333" />
+<rect x="46" y="243" width="448" height="837" rx="58" fill="url(#p1edge)" />
+<rect x="49" y="246" width="442" height="831" rx="55" fill="#080b11" />
+<rect x="54" y="251" width="432" height="821" rx="50" fill="#12151b" />
+</g>
+<g transform="translate(58 255) scale(1)" id="p1-interface" clip-path="url(#p1screen)">
+<rect x="0" y="0" width="424" height="816" rx="0" fill="#11151d" />
+<text x="31" y="36" fill="#f7f9ff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">9:41</text>
+<path d="M319 25 Q331 15 343 25 L331 38Z M350 37 L364 21 V37Z" fill="#f7f9ff" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="373" y="23" width="21" height="13" rx="3" fill="#f7f9ff" />
+<rect x="395" y="27" width="2" height="5" rx="1" fill="#f7f9ff" />
+<circle cx="212" cy="29" r="8" fill="#07090d" />
+<circle cx="214" cy="27" r="2" fill="#373b46" />
+<rect x="14" y="63" width="396" height="65" rx="23" fill="#1e242f" />
+<circle cx="47" cy="93" r="10" fill="none" stroke="#bdc6d6" stroke-width="3"/>
+<path d="M54 101L62 109" fill="none" stroke="#bdc6d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="81" y="105" fill="#f7f9ff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">notes</text>
+<circle cx="378" cy="95" r="22" fill="#f7f9ff" />
+<path d="M369 95H386M379 87L387 95L379 103" fill="none" stroke="#1e242f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="18" y="175" fill="#f7f9ff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Risultati</text>
+<rect x="14" y="197" width="396" height="131" rx="22" fill="#1e242f" />
+<g transform="translate(35 216) scale(1)" >
+<rect x="0" y="0" width="13" height="16" rx="2" fill="none" stroke="#bdc6d6" stroke-width="1.8"/>
+<path d="M4 1V16M8 5H10" fill="none" stroke="#bdc6d6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="56" y="230" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">laurent22</text>
+<g transform="translate(248 224) scale(0.76)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#bdc6d6" stroke="#bdc6d6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="263" y="230" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">51.2k</text>
+<circle cx="374" cy="233" r="23" fill="#313949" />
+<g transform="translate(374 234) scale(0.89)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="#fe586c" stroke="#fe586c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="35" y="269" fill="#f7f9ff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.65">Joplin</text>
+<text x="35" y="303" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Organizza note e attività.</text>
+<rect x="14" y="340" width="396" height="131" rx="22" fill="#1e242f" />
+<g transform="translate(35 359) scale(1)" >
+<rect x="0" y="0" width="13" height="16" rx="2" fill="none" stroke="#bdc6d6" stroke-width="1.8"/>
+<path d="M4 1V16M8 5H10" fill="none" stroke="#bdc6d6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="56" y="373" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">streetwriters</text>
+<g transform="translate(248 367) scale(0.76)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#bdc6d6" stroke="#bdc6d6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="263" y="373" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">14.6k</text>
+<circle cx="374" cy="376" r="23" fill="#313949" />
+<g transform="translate(374 377) scale(0.89)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="none" stroke="#bdc6d6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="35" y="412" fill="#f7f9ff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.65">Notesnook</text>
+<text x="35" y="446" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Note private e cifrate.</text>
+<rect x="14" y="483" width="396" height="131" rx="22" fill="#1e242f" />
+<g transform="translate(35 502) scale(1)" >
+<rect x="0" y="0" width="13" height="16" rx="2" fill="none" stroke="#bdc6d6" stroke-width="1.8"/>
+<path d="M4 1V16M8 5H10" fill="none" stroke="#bdc6d6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="56" y="516" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">AppFlowy-IO</text>
+<g transform="translate(248 510) scale(0.76)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#bdc6d6" stroke="#bdc6d6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="263" y="516" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">69.1k</text>
+<circle cx="374" cy="519" r="23" fill="#313949" />
+<g transform="translate(374 520) scale(0.89)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="none" stroke="#bdc6d6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="35" y="555" fill="#f7f9ff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.65">AppFlowy</text>
+<text x="35" y="589" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Uno spazio per la squadra.</text>
+<rect x="0" y="629" width="424" height="82" rx="0" fill="#1e242f" />
+<text x="56" y="671" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Scopri</text>
+<rect x="111" y="641" width="98" height="48" rx="17" fill="#313949" />
+<text x="160" y="671" fill="#f7f9ff" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">Cerca</text>
+<text x="264" y="671" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Preferiti</text>
+<text x="368" y="671" fill="#bdc6d6" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Opzioni</text>
+<rect x="149" y="698" width="126" height="4" rx="2" fill="#f7f9ff" />
+</g>
+</g>
+</g>
+<g transform="translate(0 976) scale(1)" >
+<defs>
+<linearGradient id="p2bg" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#ffddb7"/>
+<stop offset="1" stop-color="#f69671"/>
+</linearGradient>
+<linearGradient id="p2plane" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#3cbfa4"/>
+<stop offset="1" stop-color="#12737c"/>
+</linearGradient>
+<linearGradient id="p2edge" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#f4faff"/>
+<stop offset="1" stop-color="#445166"/>
+</linearGradient>
+<clipPath id="p2tile">
+<rect width="540" height="960" rx="28"/>
+</clipPath>
+<clipPath id="p2screen">
+<rect width="424" height="816" rx="46"/>
+</clipPath>
+</defs>
+<g clip-path="url(#p2tile)">
+<g id="p2-background">
+<rect x="0" y="0" width="540" height="960" rx="0" fill="url(#p2bg)" />
+<circle cx="450" cy="770" r="550" fill="none" stroke="#e56348" stroke-width="31" opacity="0.11"/>
+<circle cx="450" cy="770" r="498" fill="none" stroke="#e56348" stroke-width="31" opacity="0.21"/>
+<circle cx="450" cy="770" r="446" fill="none" stroke="#e56348" stroke-width="31" opacity="0.31"/>
+<circle cx="450" cy="770" r="394" fill="none" stroke="#e56348" stroke-width="31" opacity="0.41"/>
+<path d="M37 282 Q37 269 50 269 Q37 269 37 256 Q37 269 24 269Q37 269 37 282Z" fill="#4d211e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+</g>
+<g id="p2-heading">
+<g transform="translate(213 33) scale(0.29)" >
+  <path d="M24,0 L84,0 Q108,0 108,24 L108,84 Q108,108 84,108 L24,108 Q0,108 0,84 L0,24 Q0,0 24,0 Z" fill="#D5DDE6"/>
+<g transform="translate(54 54) scale(0.92 0.92) translate(-54 -54)">
+<g transform="rotate(-10 47 52)">
+  <path d="M32,21 H61 A9,9 0 0,1 70,30 V74 A9,9 0 0,1 61,83 H32 A9,9 0 0,1 23,74 V30 A9,9 0 0,1 32,21 Z" fill="#AEB9C7"/>
+</g>
+<g transform="rotate(8 57 52)">
+  <path d="M41.5,20 H71.5 A9.5,9.5 0 0,1 81,29.5 V74.5 A9.5,9.5 0 0,1 71.5,84 H41.5 A9.5,9.5 0 0,1 32,74.5 V29.5 A9.5,9.5 0 0,1 41.5,20 Z" fill="#FFFFFF"/>
+  <path d="M47.5,63.2 A4.8,4.8 0 1,1 47.49,63.2 Z" fill="none" stroke="#1C222B" stroke-width="3.5"/>
+  <path d="M47.5,63 V44.5 Q47.5,38 54,38 H63" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47.5,55 Q47.5,51.5 53,51.5 H60.5" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.5,47.9 A3.6,3.6 0 1,1 62.49,47.9 Z" fill="#1C222B"/>
+  <path d="M69,31.2 Q69,38 75.8,38 Q69,38 69,44.8 Q69,38 62.2,38 Q69,38 69,31.2 Z" fill="none" stroke="#1C222B" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<text x="252" y="58" fill="#4d211e" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.5">Fosslo</text>
+<text x="270" y="132" fill="#4d211e" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-1.2">Scopri cosa</text>
+<text x="270" y="197" fill="#4d211e" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-1.2">fa tendenza</text>
+</g>
+<g id="p2-frame">
+<rect x="44" y="257" width="452" height="836" rx="61" fill="#121828" opacity=".026"/>
+<rect x="43" y="257" width="454" height="838" rx="62" fill="#121828" opacity=".026"/>
+<rect x="42" y="257" width="456" height="840" rx="63" fill="#121828" opacity=".026"/>
+<rect x="41" y="257" width="458" height="842" rx="64" fill="#121828" opacity=".026"/>
+<rect x="39" y="257" width="462" height="846" rx="66" fill="#121828" opacity=".026"/>
+<rect x="37" y="257" width="466" height="850" rx="68" fill="#121828" opacity=".026"/>
+<rect x="33" y="257" width="474" height="858" rx="72" fill="#121828" opacity=".026"/>
+<rect x="28" y="257" width="484" height="868" rx="77" fill="#121828" opacity=".026"/>
+<rect x="21" y="257" width="498" height="882" rx="84" fill="#121828" opacity=".026"/>
+<rect x="12" y="257" width="516" height="900" rx="93" fill="#121828" opacity=".026"/>
+<rect x="39" y="407" width="7" height="56" rx="3" fill="#475164" />
+<rect x="39" y="478" width="7" height="81" rx="3" fill="#475164" />
+<rect x="494" y="450" width="7" height="94" rx="3" fill="#475164" />
+<rect x="44" y="241" width="452" height="841" rx="60" fill="#1b2333" />
+<rect x="46" y="243" width="448" height="837" rx="58" fill="url(#p2edge)" />
+<rect x="49" y="246" width="442" height="831" rx="55" fill="#080b11" />
+<rect x="54" y="251" width="432" height="821" rx="50" fill="#12151b" />
+</g>
+<g transform="translate(58 255) scale(1)" id="p2-interface" clip-path="url(#p2screen)">
+<rect x="0" y="0" width="424" height="816" rx="0" fill="#f5efe8" />
+<text x="31" y="36" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">9:41</text>
+<path d="M319 25 Q331 15 343 25 L331 38Z M350 37 L364 21 V37Z" fill="#342923" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="373" y="23" width="21" height="13" rx="3" fill="#342923" />
+<rect x="395" y="27" width="2" height="5" rx="1" fill="#342923" />
+<circle cx="212" cy="29" r="8" fill="#07090d" />
+<circle cx="214" cy="27" r="2" fill="#373b46" />
+<path d="M32 78L20 90L32 102M20 90H45" fill="none" stroke="#342923" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="64" y="101" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">Classifica</text>
+<rect x="258" y="69" width="93" height="43" rx="21.5" fill="#342923" />
+<text x="304.5" y="96.28" fill="#fffcf7" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">Giorno</text>
+<path d="M394 84A12 12 0 1 0 396 95M394 76V85H385" fill="none" stroke="#342923" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(22 133) scale(1)" >
+<path d="M1 20V10M10 20V0M19 20V6" fill="none" stroke="#342923" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="55" y="150" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0">GitHub   ·   24 h</text>
+<rect x="14" y="172" width="396" height="82" rx="20" fill="#fffcf7" />
+<rect x="27" y="189" width="46" height="46" rx="15" fill="#342923" />
+<text x="50" y="220" fill="#fffcf7" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="86" y="208" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">ollama</text>
+<circle cx="91" cy="230" r="5" fill="#28a6bc" />
+<text x="103" y="236" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">Go</text>
+<text x="252" y="211" fill="#24775b" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">+2,481</text>
+<g transform="translate(325 204) scale(0.72)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#24775b" stroke="#24775b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<circle cx="376" cy="212" r="21" fill="#f1e9dd" />
+<g transform="translate(376 213) scale(0.82)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="none" stroke="#7f6e60" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="14" y="263" width="396" height="82" rx="20" fill="#fffcf7" />
+<rect x="27" y="280" width="46" height="46" rx="15" fill="#f1e9dd" />
+<text x="50" y="311" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="86" y="299" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">n8n</text>
+<circle cx="91" cy="321" r="5" fill="#4186d9" />
+<text x="103" y="327" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">TypeScript</text>
+<text x="252" y="302" fill="#24775b" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">+1,923</text>
+<g transform="translate(325 295) scale(0.72)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#24775b" stroke="#24775b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<circle cx="376" cy="303" r="21" fill="#f1e9dd" />
+<g transform="translate(376 304) scale(0.82)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="none" stroke="#7f6e60" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="14" y="354" width="396" height="82" rx="20" fill="#fffcf7" />
+<rect x="27" y="371" width="46" height="46" rx="15" fill="#f1e9dd" />
+<text x="50" y="402" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="86" y="390" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">LocalSend</text>
+<circle cx="91" cy="412" r="5" fill="#38babb" />
+<text x="103" y="418" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">Dart</text>
+<text x="252" y="393" fill="#24775b" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">+1,560</text>
+<g transform="translate(325 386) scale(0.72)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#24775b" stroke="#24775b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<circle cx="376" cy="394" r="21" fill="#f1e9dd" />
+<g transform="translate(376 395) scale(0.82)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="#fe586c" stroke="#fe586c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="14" y="445" width="396" height="82" rx="20" fill="#fffcf7" />
+<rect x="27" y="462" width="46" height="46" rx="15" fill="#f1e9dd" />
+<text x="50" y="493" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="86" y="481" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Zed</text>
+<circle cx="91" cy="503" r="5" fill="#cd805c" />
+<text x="103" y="509" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">Rust</text>
+<text x="252" y="484" fill="#24775b" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">+1,207</text>
+<g transform="translate(325 477) scale(0.72)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#24775b" stroke="#24775b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<circle cx="376" cy="485" r="21" fill="#f1e9dd" />
+<g transform="translate(376 486) scale(0.82)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="none" stroke="#7f6e60" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="14" y="536" width="396" height="82" rx="20" fill="#fffcf7" />
+<rect x="27" y="553" width="46" height="46" rx="15" fill="#f1e9dd" />
+<text x="50" y="584" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<text x="86" y="572" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Jellyfin</text>
+<circle cx="91" cy="594" r="5" fill="#8072d9" />
+<text x="103" y="600" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">C#</text>
+<text x="252" y="575" fill="#24775b" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">+935</text>
+<g transform="translate(325 568) scale(0.72)" >
+<path d="M0 -10 L3 -3 L10 -3 L5 2 L6 9 L0 5 L-6 9 L-5 2 L-10 -3 L-3 -3 Z" fill="#24775b" stroke="#24775b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<circle cx="376" cy="576" r="21" fill="#f1e9dd" />
+<g transform="translate(376 577) scale(0.82)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="none" stroke="#7f6e60" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="0" y="629" width="424" height="82" rx="0" fill="#fffcf7" />
+<rect x="7" y="641" width="98" height="48" rx="17" fill="#f1e9dd" />
+<text x="56" y="671" fill="#342923" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0">Scopri</text>
+<text x="160" y="671" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Cerca</text>
+<text x="264" y="671" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Preferiti</text>
+<text x="368" y="671" fill="#7f6e60" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="15" font-weight="400" text-anchor="middle" letter-spacing="0">Opzioni</text>
+<rect x="149" y="698" width="126" height="4" rx="2" fill="#342923" />
+</g>
+</g>
+</g>
+<g transform="translate(556 976) scale(1)" >
+<defs>
+<linearGradient id="p3bg" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#13444a"/>
+<stop offset="1" stop-color="#197575"/>
+</linearGradient>
+<linearGradient id="p3plane" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#3cbfa4"/>
+<stop offset="1" stop-color="#12737c"/>
+</linearGradient>
+<linearGradient id="p3edge" x1="0" y1="0" x2="0.75" y2="1">
+<stop stop-color="#f4faff"/>
+<stop offset="1" stop-color="#445166"/>
+</linearGradient>
+<clipPath id="p3tile">
+<rect width="540" height="960" rx="28"/>
+</clipPath>
+<clipPath id="p3screen">
+<rect width="424" height="816" rx="46"/>
+</clipPath>
+</defs>
+<g clip-path="url(#p3tile)">
+<g id="p3-background">
+<rect x="0" y="0" width="540" height="960" rx="0" fill="url(#p3bg)" />
+<circle cx="72" cy="770" r="550" fill="none" stroke="#39cfab" stroke-width="31" opacity="0.11"/>
+<circle cx="72" cy="770" r="498" fill="none" stroke="#39cfab" stroke-width="31" opacity="0.21"/>
+<circle cx="72" cy="770" r="446" fill="none" stroke="#39cfab" stroke-width="31" opacity="0.31"/>
+<circle cx="72" cy="770" r="394" fill="none" stroke="#39cfab" stroke-width="31" opacity="0.41"/>
+<path d="M37 282 Q37 269 50 269 Q37 269 37 256 Q37 269 24 269Q37 269 37 282Z" fill="#e0fff3" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+</g>
+<g id="p3-heading">
+<g transform="translate(213 33) scale(0.29)" >
+  <path d="M24,0 L84,0 Q108,0 108,24 L108,84 Q108,108 84,108 L24,108 Q0,108 0,84 L0,24 Q0,0 24,0 Z" fill="#D5DDE6"/>
+<g transform="translate(54 54) scale(0.92 0.92) translate(-54 -54)">
+<g transform="rotate(-10 47 52)">
+  <path d="M32,21 H61 A9,9 0 0,1 70,30 V74 A9,9 0 0,1 61,83 H32 A9,9 0 0,1 23,74 V30 A9,9 0 0,1 32,21 Z" fill="#AEB9C7"/>
+</g>
+<g transform="rotate(8 57 52)">
+  <path d="M41.5,20 H71.5 A9.5,9.5 0 0,1 81,29.5 V74.5 A9.5,9.5 0 0,1 71.5,84 H41.5 A9.5,9.5 0 0,1 32,74.5 V29.5 A9.5,9.5 0 0,1 41.5,20 Z" fill="#FFFFFF"/>
+  <path d="M47.5,63.2 A4.8,4.8 0 1,1 47.49,63.2 Z" fill="none" stroke="#1C222B" stroke-width="3.5"/>
+  <path d="M47.5,63 V44.5 Q47.5,38 54,38 H63" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47.5,55 Q47.5,51.5 53,51.5 H60.5" fill="none" stroke="#1C222B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62.5,47.9 A3.6,3.6 0 1,1 62.49,47.9 Z" fill="#1C222B"/>
+  <path d="M69,31.2 Q69,38 75.8,38 Q69,38 69,44.8 Q69,38 62.2,38 Q69,38 69,31.2 Z" fill="none" stroke="#1C222B" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<text x="252" y="58" fill="#e0fff3" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.5">Fosslo</text>
+<text x="270" y="132" fill="#e0fff3" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-1.2">Traduci</text>
+<text x="270" y="197" fill="#e0fff3" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="55" font-weight="700" text-anchor="middle" letter-spacing="-1.2">offline</text>
+</g>
+<g id="p3-frame">
+<rect x="44" y="257" width="452" height="836" rx="61" fill="#121828" opacity=".026"/>
+<rect x="43" y="257" width="454" height="838" rx="62" fill="#121828" opacity=".026"/>
+<rect x="42" y="257" width="456" height="840" rx="63" fill="#121828" opacity=".026"/>
+<rect x="41" y="257" width="458" height="842" rx="64" fill="#121828" opacity=".026"/>
+<rect x="39" y="257" width="462" height="846" rx="66" fill="#121828" opacity=".026"/>
+<rect x="37" y="257" width="466" height="850" rx="68" fill="#121828" opacity=".026"/>
+<rect x="33" y="257" width="474" height="858" rx="72" fill="#121828" opacity=".026"/>
+<rect x="28" y="257" width="484" height="868" rx="77" fill="#121828" opacity=".026"/>
+<rect x="21" y="257" width="498" height="882" rx="84" fill="#121828" opacity=".026"/>
+<rect x="12" y="257" width="516" height="900" rx="93" fill="#121828" opacity=".026"/>
+<rect x="39" y="407" width="7" height="56" rx="3" fill="#475164" />
+<rect x="39" y="478" width="7" height="81" rx="3" fill="#475164" />
+<rect x="494" y="450" width="7" height="94" rx="3" fill="#475164" />
+<rect x="44" y="241" width="452" height="841" rx="60" fill="#1b2333" />
+<rect x="46" y="243" width="448" height="837" rx="58" fill="url(#p3edge)" />
+<rect x="49" y="246" width="442" height="831" rx="55" fill="#080b11" />
+<rect x="54" y="251" width="432" height="821" rx="50" fill="#12151b" />
+</g>
+<g transform="translate(58 255) scale(1)" id="p3-interface" clip-path="url(#p3screen)">
+<rect x="0" y="0" width="424" height="816" rx="0" fill="#bee3d8" />
+<text x="31" y="36" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">9:41</text>
+<path d="M319 25 Q331 15 343 25 L331 38Z M350 37 L364 21 V37Z" fill="#172c27" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="373" y="23" width="21" height="13" rx="3" fill="#172c27" />
+<rect x="395" y="27" width="2" height="5" rx="1" fill="#172c27" />
+<circle cx="212" cy="29" r="8" fill="#07090d" />
+<circle cx="214" cy="27" r="2" fill="#373b46" />
+<rect x="0" y="58" width="424" height="675" rx="28" fill="#fafdf9" />
+<rect x="184" y="66" width="56" height="5" rx="3" fill="#e4eee8" />
+<text x="23" y="112" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">localsend / LocalSend</text>
+<circle cx="337" cy="103" r="20" fill="#e4eee8" />
+<g transform="translate(337 105) scale(0.78)" >
+<path d="M0 12 C-3 9 -15 1 -15 -7 C-15 -16 -5 -19 0 -11 C5 -19 15 -16 15 -7 C15 1 3 9 0 12Z" fill="#fe586c" stroke="#fe586c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<circle cx="388" cy="103" r="20" fill="#e4eee8" />
+<path d="M381 96L395 110M395 96L381 110" fill="none" stroke="#172c27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="23" y="154" fill="#49635b" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0">Condividi file con i dispositivi vicini.</text>
+<rect x="20" y="180" width="121" height="43" rx="21.5" fill="#172c27" />
+<text x="80.5" y="207.28" fill="#fafdf9" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">Panoramica</text>
+<rect x="149" y="180" width="121" height="43" rx="21.5" fill="#e4eee8" />
+<text x="209.5" y="207.28" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">File</text>
+<rect x="278" y="180" width="121" height="43" rx="21.5" fill="#e4eee8" />
+<text x="338.5" y="207.28" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">Versioni</text>
+<rect x="20" y="241" width="123" height="42" rx="21.0" fill="#e4eee8" />
+<text x="81.5" y="267.44" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">Traduci</text>
+<rect x="151" y="241" width="128" height="42" rx="21.0" fill="#e4eee8" />
+<text x="215.0" y="267.44" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0">Chiedi all’IA</text>
+<rect x="287" y="241" width="117" height="42" rx="21.0" fill="#e4eee8" />
+<text x="345.5" y="267.78" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0">☆ Star</text>
+<text x="22" y="347" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="36" font-weight="700" text-anchor="start" letter-spacing="-1.3">LocalSend</text>
+<rect x="23" y="364" width="377" height="1.5" rx="1" fill="#e4eee8" />
+<text x="23" y="402" fill="#172c27" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="19.7" font-weight="400" text-anchor="start" letter-spacing="0">Collega i due dispositivi alla stessa rete.</text>
+<text x="23" y="435" fill="#49635b" font-family="Arial, Segoe UI, Noto Sans, Verdana, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Senza account né cloud.</text>
+<g transform="translate(23 460) scale(1.07)" >
+<rect x="0" y="0" width="352" height="187" rx="20" fill="#daefe6" />
+<circle cx="177" cy="93" r="48" fill="none" stroke="#a8d8c9" stroke-width="1.6" opacity=".77"/>
+<circle cx="177" cy="93" r="62" fill="none" stroke="#a8d8c9" stroke-width="1.6" opacity=".77"/>
+<circle cx="177" cy="93" r="76" fill="none" stroke="#a8d8c9" stroke-width="1.6" opacity=".77"/>
+<circle cx="177" cy="93" r="90" fill="none" stroke="#a8d8c9" stroke-width="1.6" opacity=".77"/>
+<g transform="translate(66 22) scale(1) rotate(-12 53 60)" >
+<rect x="0" y="4" width="105" height="123" rx="13" fill="#95c5bd" />
+<rect x="0" y="0" width="105" height="123" rx="13" fill="#ffffff" />
+<path d="M27 67 L44 23 H47 L64 67 M33 53 H58" fill="none" stroke="#116661" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="19" y="84" width="66" height="6" rx="3" fill="#a1c9c0" />
+<rect x="19" y="98" width="44" height="6" rx="3" fill="#a1c9c0" />
+</g>
+<g transform="translate(183 39) scale(1) rotate(10 53 60)" >
+<rect x="0" y="4" width="106" height="123" rx="13" fill="#0b5653" />
+<rect x="0" y="0" width="106" height="123" rx="13" fill="#198577" />
+<path d="M51 19L54 26 M29 32H79 M68 34Q63 55 32 71M39 41Q49 61 75 70" fill="none" stroke="#fbfcef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="19" y="86" width="66" height="6" rx="3" fill="#90e3c3" />
+<rect x="19" y="100" width="44" height="6" rx="3" fill="#90e3c3" />
+</g>
+<circle cx="174" cy="99" r="26" fill="#ffcc75" />
+<path d="M162 93H185L178 86 M186 105H163L170 112" fill="none" stroke="#644a27" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M55 101Q55 116 68 116Q55 116 55 132Q55 116 40 116Q55 116 55 101 M298 22Q298 40 314 40Q298 40 298 56Q298 40 282 40Q298 40 298 22" fill="#17897e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+</g>
+</svg>

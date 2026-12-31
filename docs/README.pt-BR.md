@@ -8,6 +8,13 @@ Quer um app para ler quadrinhos offline, mas não sabe o nome de nenhum? É só 
 
 **[Baixar o APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Todos os arquivos](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/pt-BR-mobile.svg">
+  <img src="preview/pt-BR.svg" width="100%" alt="Prévia do app · Deslize e explore o GitHub · Achou? Salve nos favoritos · Veja o que está em alta · Traduza offline">
+</picture>
+
+<sub>As posições no ranking e o número de estrelas são ilustrativos.</sub>
+
 Android 9 ou mais recente · ARM64 · Android System WebView atualizado
 
 Para instalar o Fosslo, baixe e abra o APK no celular. Os dois arquivos ZIP só são necessários para compilar o app.

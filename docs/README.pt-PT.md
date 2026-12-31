@@ -8,6 +8,13 @@ Procura uma aplicação para ler banda desenhada sem ligação à Internet e nã
 
 **[Transferir o APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Todos os ficheiros](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/pt-PT-mobile.svg">
+  <img src="preview/pt-PT.svg" width="100%" alt="Pré-visualização · Explore o GitHub ao seu ritmo · Pesquise e guarde nos favoritos · Veja as tendências · Traduza sem Internet">
+</picture>
+
+<sub>As classificações e o número de estrelas são meramente ilustrativos.</sub>
+
 Android 9 ou posterior · ARM64 · Android System WebView atualizado
 
 Para instalar o Fosslo, transfira o APK e abra-o no telemóvel. Só precisa dos dois ficheiros ZIP se quiser compilar a aplicação.

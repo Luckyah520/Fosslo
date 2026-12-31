@@ -8,6 +8,13 @@ Cerchi un’app per leggere fumetti offline su Android, ma non sai come si chiam
 
 **[Scarica l’APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Tutti i file](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/it-mobile.svg">
+  <img src="preview/it.svg" width="100%" alt="Anteprima dell’app · Scorri i progetti su GitHub · Cerca e salva tra i preferiti · Scopri cosa fa tendenza · Traduci offline">
+</picture>
+
+<sub>Le posizioni in classifica e il numero di stelle sono a titolo di esempio.</sub>
+
 Android 9 o versioni successive · ARM64 · Android System WebView aggiornato
 
 Per installare Fosslo, scarica e apri il file APK sul telefono. I due archivi ZIP servono solo per compilare l’app.

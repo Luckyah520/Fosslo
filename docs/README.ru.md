@@ -8,6 +8,13 @@
 
 **[Скачать APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [Все файлы выпуска](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="preview/ru-mobile.svg">
+  <img src="preview/ru.svg" width="100%" alt="Примеры экранов · Листайте проекты GitHub · Нашли? Сразу в избранное · Что сейчас в тренде · Перевод без интернета">
+</picture>
+
+<sub>Места в рейтинге и количество звёзд приведены для примера.</sub>
+
 Android 9 и новее · ARM64 · Актуальная версия Android System WebView
 
 Для установки скачайте и откройте APK на телефоне. Два ZIP-архива нужны только для самостоятельной сборки приложения.

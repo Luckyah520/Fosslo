@@ -8,6 +8,13 @@ Know what you want an app to do, but not what it’s called? Describe what you n
 
 **[Download the APK · v0.70](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/Fosslo-0.70.apk)** &nbsp;·&nbsp; [All release files](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70/SHA256SUMS)
 
+<picture>
+  <source media="(max-width: 720px)" srcset="docs/preview/en-mobile.svg">
+  <img src="docs/preview/en.svg" width="100%" alt="App previews · Swipe through GitHub · Find it. Save it. · See what’s trending · Translate READMEs offline">
+</picture>
+
+<sub>Interface illustrations with sample rankings and star counts.</sub>
+
 Android 9 or later · ARM64 · An up-to-date Android System WebView
 
 To install Fosslo, download and open the APK on your phone. You only need the two ZIP files if you plan to build the app yourself.

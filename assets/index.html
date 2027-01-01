@@ -957,7 +957,9 @@ h1,h2,#feed h2,.settings h2,.result strong,#rankList strong,#rankPeriodBtn,.like
 .setting small,#wallInfo small,#advEntrySub,.advNote{font-size:calc(12px * var(--ui-scale));line-height:var(--line-height);letter-spacing:var(--ui-ls);overflow-wrap:anywhere}
 header button,footer button,#tabs button,#advTabs button,.pillBtn,#rankPeriodBtn,.catSort button,.advMiniBtn{letter-spacing:var(--ui-ls);min-width:0}
 #dlFab .dlDot{background:var(--accent-on)}
-.stage.has-portrait:has(.excerpt:not(:empty)) .summary,.stage:not(:has(img)) .summary{background:var(--summary-bg)}
+ /* README summaries sit on the card in every feed layout. Keep the surface and text
+    in the same theme palette, including image cards in Obsidian. */
+ .stage .summary{background:var(--summary-bg)}
 .stage.has-portrait:has(.excerpt:not(:empty)) img.portrait{background:var(--bg-stage)}
 .stage.has-portrait:not(:has(.excerpt:not(:empty))),.heroBanner{background:var(--bg-stage)}
 .heroPill{background:var(--bg-surface)}

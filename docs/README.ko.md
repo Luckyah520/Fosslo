@@ -1,4 +1,4 @@
-# <img src="icon.svg" width="48" height="48" alt=""> Fosslo
+# ![](https://raw.githubusercontent.com/Luckyah520/Fosslo/main/docs/icon.png) Fosslo
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
@@ -8,12 +8,9 @@
 
 **[APK 다운로드 · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [전체 배포 파일](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
-<picture>
-  <source media="(max-width: 720px)" srcset="preview/ko-mobile.svg">
-  <img src="preview/ko.svg" width="100%" alt="화면 예시 · GitHub가 처음이라면 짧은 영상을 넘기듯 프로젝트를 만나 보세요 · 한국어로 검색 이름을 몰라도 원하는 기능만 적어 보세요 · 한 손으로 가볍게 옆으로 밀어 순위를 바꾸고 하트로 저장해요 · 영문 문서도 한국어로 화면 언어 12개 · 오프라인 번역 9개 언어">
-</picture>
+![화면 예시 · GitHub가 처음이라면 짧은 영상을 넘기듯 프로젝트를 만나 보세요 · 한국어로 검색 이름을 몰라도 원하는 기능만 적어 보세요 · 한 손으로 가볍게 옆으로 밀어 순위를 바꾸고 하트로 저장해요 · 영문 문서도 한국어로 화면 언어 12개 · 오프라인 번역 9개 언어](https://raw.githubusercontent.com/Luckyah520/Fosslo/main/docs/preview/ko-mobile.png)
 
-<sub>화면 속 순위와 별표 수는 예시입니다.</sub>
+[이미지 크게 보기](https://github.com/Luckyah520/Fosslo/blob/main/docs/preview/ko-mobile.png) · <sub>화면 속 순위와 별표 수는 예시입니다.</sub>
 
 Android 9 이상 · ARM64 · Android 시스템 WebView 최신 버전 권장
 

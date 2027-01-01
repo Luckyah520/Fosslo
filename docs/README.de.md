@@ -1,4 +1,4 @@
-# <img src="icon.svg" width="48" height="48" alt=""> Fosslo
+# ![](https://raw.githubusercontent.com/Luckyah520/Fosslo/main/docs/icon.png) Fosslo
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
@@ -8,12 +8,9 @@ Wische wie bei kurzen Videos von Projekt zu Projekt und bleib dort hängen, wo e
 
 **[APK herunterladen · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [Alle Dateien](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
-<picture>
-  <source media="(max-width: 720px)" srcset="preview/de-mobile.svg">
-  <img src="preview/de.svg" width="100%" alt="App-Vorschau · Neu auf GitHub? Wisch dich durch die Projekte · Auf Deutsch suchen Beschreib einfach, was du brauchst · Fürs Handy gemacht Seitlich wischen, um die Rangliste zu wechseln · Auf Deutsch lesen 12 Menüsprachen · 9 Offline-Sprachpakete">
-</picture>
+![App-Vorschau · Neu auf GitHub? Wisch dich durch die Projekte · Auf Deutsch suchen Beschreib einfach, was du brauchst · Fürs Handy gemacht Seitlich wischen, um die Rangliste zu wechseln · Auf Deutsch lesen 12 Menüsprachen · 9 Offline-Sprachpakete](https://raw.githubusercontent.com/Luckyah520/Fosslo/main/docs/preview/de-mobile.png)
 
-<sub>Die Abbildungen zeigen beispielhafte Platzierungen und Sterne.</sub>
+[Vorschau vergrößern](https://github.com/Luckyah520/Fosslo/blob/main/docs/preview/de-mobile.png) · <sub>Die Abbildungen zeigen beispielhafte Platzierungen und Sterne.</sub>
 
 Ab Android 9 · ARM64 · Aktuelle Version von Android System WebView empfohlen
 

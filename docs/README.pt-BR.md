@@ -1,4 +1,4 @@
-# <img src="icon.svg" width="48" height="48" alt=""> Fosslo
+# ![](https://raw.githubusercontent.com/Luckyah520/Fosslo/main/docs/icon.png) Fosslo
 
 [English](../README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · **Português (Brasil)** · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
@@ -8,12 +8,9 @@ Deslize de um projeto para outro como faria com vídeos curtos. Gostou de um? To
 
 **[Baixar o APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [Todos os arquivos](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
-<picture>
-  <source media="(max-width: 720px)" srcset="preview/pt-BR-mobile.svg">
-  <img src="preview/pt-BR.svg" width="100%" alt="Prévia do app · Chegando ao GitHub? Deslize até achar um projeto que você curta · Busque em português Descreva o que você quer fazer · Feito para o celular Deslize para o lado e mude de ranking · Leia em português Interface em 12 idiomas · 9 pacotes offline">
-</picture>
+![Prévia do app · Chegando ao GitHub? Deslize até achar um projeto que você curta · Busque em português Descreva o que você quer fazer · Feito para o celular Deslize para o lado e mude de ranking · Leia em português Interface em 12 idiomas · 9 pacotes offline](https://raw.githubusercontent.com/Luckyah520/Fosslo/main/docs/preview/pt-BR-mobile.png)
 
-<sub>As posições no ranking e o número de estrelas são ilustrativos.</sub>
+[Ampliar imagem](https://github.com/Luckyah520/Fosslo/blob/main/docs/preview/pt-BR-mobile.png) · <sub>As posições no ranking e o número de estrelas são ilustrativos.</sub>
 
 Android 9 ou mais recente · ARM64 · Android System WebView atualizado
 

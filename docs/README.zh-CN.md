@@ -1,4 +1,4 @@
-# <img src="icon.svg" width="48" height="48" alt=""> Fosslo
+# ![](https://raw.githubusercontent.com/Luckyah520/Fosslo/main/docs/icon.png) Fosslo
 
 [English](../README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Italiano](README.it.md)
 
@@ -8,12 +8,9 @@
 
 **[下载 APK · v0.70.1](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/Fosslo-0.70.1.apk)** &nbsp;·&nbsp; [查看全部发布文件](https://github.com/Luckyah520/Fosslo/releases/tag/v0.70.1) &nbsp;·&nbsp; [SHA256SUMS](https://github.com/Luckyah520/Fosslo/releases/download/v0.70.1/SHA256SUMS)
 
-<picture>
-  <source media="(max-width: 720px)" srcset="preview/zh-CN-mobile.svg">
-  <img src="preview/zh-CN.svg" width="100%" alt="界面示意 · 第一次逛 GitHub？ 像刷视频一样，上下滑着找项目 · 用自己的话搜 不知道项目名，描述需求就行 · 专为手机设计 左右滑动切榜，点个爱心就能存 · 轻松读英文文档 12 种界面语言 · 9 种离线翻译包">
-</picture>
+![界面示意 · 第一次逛 GitHub？ 像刷视频一样，上下滑着找项目 · 用自己的话搜 不知道项目名，描述需求就行 · 专为手机设计 左右滑动切榜，点个爱心就能存 · 轻松读英文文档 12 种界面语言 · 9 种离线翻译包](https://raw.githubusercontent.com/Luckyah520/Fosslo/main/docs/preview/zh-CN-mobile.png)
 
-<sub>界面示意图，排名和星数为示例。</sub>
+[查看大图](https://github.com/Luckyah520/Fosslo/blob/main/docs/preview/zh-CN-mobile.png) · <sub>界面示意图，排名和星数为示例。</sub>
 
 Android 9 及以上 · ARM64 · 建议更新 Android 系统 WebView
 
